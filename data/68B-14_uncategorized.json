@@ -1,0 +1,2580 @@
+[
+ {
+  "name": "Grouper",
+  "scientific_name": "Centropristis ocyurus",
+  "regulations": [
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic (incl. Monroe)",
+    "value": "4 per day",
+    "details": "Aggregate bag limit. Except as provided elsewhere in this rule, no recreational harvester shall harvest within or without Florida waters, nor possess within or without Florida waters, more than a total of 4 grouper per day in the Gulf of America excluding waters of Monroe County in any combination of species, or more than a total of 3 grouper per day in the Atlantic Ocean and all waters of Monroe County, in any combination of species.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Grouper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "1. Grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Coney.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "a. Coney.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Graysby.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "b. Graysby.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Misty grouper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "c. Misty grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red hind.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "d. Red hind.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Rock hind.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "e. Rock hind.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Groupers and Sea Basses \u2013 Family Serranidae:",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(b) Groupers and Sea Basses \u2013 Family Serranidae:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Bank sea bass \u2013 *Centropristis ocyurus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "1. Bank sea bass \u2013 *Centropristis ocyurus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Coney \u2013 *Epinephelus fulvus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "4. Coney \u2013 *Epinephelus fulvus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Graysby \u2013 *Epinephelus cruentatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "6. Graysby \u2013 *Epinephelus cruentatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Misty grouper \u2013 *Epinephelus mystacinus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "7. Misty grouper \u2013 *Epinephelus mystacinus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red hind \u2013 *Epinephelus guttatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "9. Red hind \u2013 *Epinephelus guttatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Rock hind \u2013 *Epinephelus adscensionis*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "10. Rock hind \u2013 *Epinephelus adscensionis*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Rock sea bass \u2013 *Centropristis philadelphica*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "11. Rock sea bass \u2013 *Centropristis philadelphica*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Yellowedge grouper \u2013 *Epinephelus flavolimbatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "16. Yellowedge grouper \u2013 *Epinephelus flavolimbatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Grouper (measured in terms of total length), except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park.",
+    "section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "context": "(4) Grouper (measured in terms of total length), except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Grouper (measured in terms of total length).",
+    "section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "context": "(d) Grouper (measured in terms of total length).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Grouper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(2) Grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "If fishing in state waters of the Atlantic Ocean, either a valid transferable commercial permit or a trip-limited commercial permit for South Atlantic snapper-grouper pursuant to 50 C.F.R. \u00a7622.170(a)(1) issued to and possessed aboard the vessel.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "1. If fishing in state waters of the Atlantic Ocean, either a valid transferable commercial permit or a trip-limited commercial permit for South Atlantic snapper-grouper pursuant to 50 C.F.R. \u00a7622.170(a)(1) issued to and possessed aboard the vessel.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Grouper.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(b) Grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Spearing. This provision shall not be construed to allow the use of any powerhead, bangstick, or handheld device employing an explosive charge for the harvest in state waters of any snapper or grouper listed in Rule 68B-14.001, F.A.C.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(c) Spearing. This provision shall not be construed to allow the use of any powerhead, bangstick, or handheld device employing an explosive charge for the harvest in state waters of any snapper or grouper listed in Rule 68B-14.001, F.A.C.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Landed in Whole Condition Exception \u2013 Recreational anglers that lawfully harvest species listed as South Atlantic Snapper-Grouper in Table 4 of Appendix A to 50 C.F.R. \u00a7622 (as of June 22, 2016), in waters of the Commonwealth of the Bahamas are exempt from the requirement to land such fish in whole condition under the following conditions:",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(5) Landed in Whole Condition Exception \u2013 Recreational anglers that lawfully harvest species listed as South Atlantic Snapper-Grouper in Table 4 of Appendix A to 50 C.F.R. \u00a7622 (as of June 22, 2016), in waters of the Commonwealth of the Bahamas are exempt from the requirement to land such fish in whole condition under the following conditions:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Skin must remain intact on the entire fillet of any fish carcass as specified in 50 C.F.R. \u00a7622.186 (as of January 27, 2016).",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(a) Skin must remain intact on the entire fillet of any fish carcass as specified in 50 C.F.R. \u00a7622.186 (as of January 27, 2016).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A person or vessel that lawfully harvests fish in Bahamian waters and transits through Florida waters must comply with the bag and possession limits specified in 50 C.F.R. \u00a7622.187 (as of January 27, 2016), and the seasons specified in 50 C.F.R. \u00a7622.183-184 (as of January 27, 2016). Two fillets of fish, regardless of the length of each fillet, is equivalent to one fish.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(b) A person or vessel that lawfully harvests fish in Bahamian waters and transits through Florida waters must comply with the bag and possession limits specified in 50 C.F.R. \u00a7622.187 (as of January 27, 2016), and the seasons specified in 50 C.F.R. \u00a7622.183-184 (as of January 27, 2016). Two fillets of fish, regardless of the length of each fillet, is equivalent to one fish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Valid Bahamian fishing and cruising permits are on board the vessel.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(c) Valid Bahamian fishing and cruising permits are on board the vessel.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each person on the vessel has a valid government passport with current stamps and dates from the Commonwealth of the Bahamas.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(d) Each person on the vessel has a valid government passport with current stamps and dates from the Commonwealth of the Bahamas.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The vessel is in transit through state waters with fishing gear appropriately stowed. For the purpose of this rule, a vessel is in transit when it is on a direct and continuous course through state waters and no one aboard the vessel fishes in state waters. For the purpose of this rule, fishing gear appropriately stowed means that terminal gear (i.e., hook, leader, sinker, flasher, or bait) used with an automatic reel, bandit gear, buoy gear, handline, or rod and reel must be disconnected and stowed separately from such fishing gear. Sinkers must be disconnected from the down rigger and stowed separately.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(e) The vessel is in transit through state waters with fishing gear appropriately stowed. For the purpose of this rule, a vessel is in transit when it is on a direct and continuous course through state waters and no one aboard the vessel fishes in state waters. For the purpose of this rule, fishing gear appropriately stowed means that terminal gear (i.e., hook, leader, sinker, flasher, or bait) used with an automatic reel, bandit gear, buoy gear, handline, or rod and reel must be disconnected and stowed separately from such fishing gear. Sinkers must be disconnected from the down rigger and stowed separately.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Fish harvested from Bahamian waters and transited to Florida pursuant to the requirements specified in this rule may not be sold or purchased.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(f) Fish harvested from Bahamian waters and transited to Florida pursuant to the requirements specified in this rule may not be sold or purchased.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 12-11-86, Amended 2-1-90, 7-15-96, 12-31-98, Formerly 46-14.006, Amended 9-13-16, 4-1-20.*",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(f) Fish harvested from Bahamian waters and transited to Florida pursuant to the requirements specified in this rule may not be sold or purchased.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Groupers.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "(c) Groupers.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Snapper",
+  "scientific_name": "Apsilus dentatus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "(c)1. Gray (mangrove) snapper harvested recreationally 10 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray (mangrove) snapper harvested commercially 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray (mangrove) snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "10 per day",
+    "details": "Aggregate bag limit. Except as provided elsewhere in this rule, no recreational harvester shall harvest within or without Florida waters, nor possess within or without Florida waters, more than a total of 10 snapper per day, in any combination of species.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Snapper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "2. Snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Black snapper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "a. Black snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snappers \u2013 Family Lutjanidae:",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(c) Snappers \u2013 Family Lutjanidae:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Black snapper \u2013 *Apsilus dentatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "1. Black snapper \u2013 *Apsilus dentatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Blackfin snapper \u2013 *Lutjanus buccanella*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "2. Blackfin snapper \u2013 *Lutjanus buccanella*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gray (mangrove) snapper \u2013 *Lutjanus griseus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "5. Gray (mangrove) snapper \u2013 *Lutjanus griseus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Queen snapper \u2013 *Etelis oculatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "9. Queen snapper \u2013 *Etelis oculatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snapper (measured in terms of total length), except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park.",
+    "section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "context": "(7) Snapper (measured in terms of total length), except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snapper (measured in terms of total length).",
+    "section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "context": "(f) Snapper (measured in terms of total length).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snapper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(1) Snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gray (mangrove) snapper. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 gray (mangrove) snapper per day. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(b) Gray (mangrove) snapper. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 gray (mangrove) snapper per day. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snapper.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(a) Snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snappers.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "(e) Snappers.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Dog snapper",
+  "scientific_name": "Lutjanus jocu",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Dog snapper 12 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Dog snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Dog snapper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "b. Dog snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dog snapper \u2013 *Lutjanus jocu*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "4. Dog snapper \u2013 *Lutjanus jocu*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Mahogany snapper",
+  "scientific_name": "Lutjanus mahogoni",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Mahogany snapper 12 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Mahogany snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Mahogany snapper.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "c. Mahogany snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Mahogany snapper \u2013 *Lutjanus mahogoni*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "7. Mahogany snapper \u2013 *Lutjanus mahogoni*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The requirement of a valid transferable commercial permit or a trip-limited commercial permit for South Atlantic snapper-grouper in subsection (1), shall not apply to the harvest of black snapper, dog snapper, mahogany snapper, schoolmaster, or wenchman for commercial purposes in the Atlantic Ocean.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(b) The requirement of a valid transferable commercial permit or a trip-limited commercial permit for South Atlantic snapper-grouper in subsection (1), shall not apply to the harvest of black snapper, dog snapper, mahogany snapper, schoolmaster, or wenchman for commercial purposes in the Atlantic Ocean.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The requirement of a valid commercial vessel permit for Gulf reef fish in subsection (1), shall not apply to the harvest of bank sea bass, black sea bass, coney, graysby, misty grouper, red hind, rock hind, rock sea bass, black snapper, dog snapper, mahogany snapper, schoolmaster, or red porgy for commercial purposes in the Gulf of America.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(c) The requirement of a valid commercial vessel permit for Gulf reef fish in subsection (1), shall not apply to the harvest of bank sea bass, black sea bass, coney, graysby, misty grouper, red hind, rock hind, rock sea bass, black snapper, dog snapper, mahogany snapper, schoolmaster, or red porgy for commercial purposes in the Gulf of America.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Schoolmaster",
+  "scientific_name": "Lutjanus apodus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Schoolmaster 10 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Schoolmaster snapper 10 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Schoolmaster.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "d. Schoolmaster.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Schoolmaster \u2013 *Lutjanus apodus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "11. Schoolmaster \u2013 *Lutjanus apodus*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Wenchman",
+  "scientific_name": "Pristipomoides aquilonaris",
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Wenchman.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "e. Wenchman.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Wenchman \u2013 *Pristipomoides aquilonaris*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "14. Wenchman \u2013 *Pristipomoides aquilonaris*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Red snapper",
+  "scientific_name": "Lutjanus campechanus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "Red snapper harvested from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "16 inches",
+    "details": "(h)1. Red snapper harvested recreationally from the Gulf of America 16 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "13 inches",
+    "details": "Red snapper harvested commercially from the Gulf of America 13 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "13 inches",
+    "details": "Red snapper 13 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "2 per day",
+    "details": "Red snapper. Except as provided elsewhere in this chapter, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 2 red snapper per day, nor shall a recreational harvester harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, more than 2 red snapper per day. On any vessel licensed to carry customers wherein a fee is paid, either directly or indirectly, for the purpose of taking or attempting to take marine fish in the Gulf of America, the applicable bag and possession limit specified in this rule shall not extend to the operator of such vessel or any person employed as a crewman of such vessel. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a), only if harvested in or from state waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "Open",
+    "details": "Red Snapper Open Seasons. Pursuant to Section 120.81(5), F.S., the Commission shall give notice of red snapper open seasons for all waters of the Gulf of America: electronically at: www.myfwc.com/fishing/saltwater/recreational/snappers/.",
+    "source_section": "68B-14.0038 Recreational Snapper Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "Closed",
+    "details": "Red Snapper Closed Seasons. Except as provided elsewhere in this chapter, no recreational harvester shall harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, any red snapper outside of the open season established by the procedure in subsection (1).",
+    "source_section": "68B-14.0038 Recreational Snapper Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "The size limit, bag limit, and seasons for red snapper harvested recreationally in the Gulf of America apply to all recreational harvesters within or without Florida waters, except for recreational harvesters on a vessel that has been issued a valid federal Charter/Headboat permit for Gulf Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b) any time during the fishing year. Vessels for hire that do not possess aboard the vessel a valid federal Gulf of America Charter/Headboat permit for Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b) are prohibited from fishing for or possessing red snapper in federal EEZ waters of the Gulf of America.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(d) The size limit, bag limit, and seasons for red snapper harvested recreationally in the Gulf of America apply to all recreational harvesters within or without Florida waters, except for recreational harvesters on a vessel that has been issued a valid federal Charter/Headboat permit for Gulf Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b) any time during the fishing year. Vessels for hire that do not possess aboard the vessel a valid federal Gulf of America Charter/Headboat permit for Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b) are prohibited from fishing for or possessing red snapper in federal EEZ waters of the Gulf of America.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red snapper \u2013 *Lutjanus campechanus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "10. Red snapper \u2013 *Lutjanus campechanus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 10-20-98, Formerly 46-14.0038, Amended 12-30-99, 3-12-09, 8-7-09, 10-16-09, 6-4-10, 10-8-10, 7-22-11, 7-6-12, 5-31-13, 10-31-13, 5-24-14, 5-23-15, 5-7-16, 5-23-17, 4-1-20, 5-5-24.*",
+    "section": "68B-14.0038 Recreational Snapper Seasons.",
+    "context": "(2) Red Snapper Closed Seasons. Except as provided elsewhere in this chapter, no recreational harvester shall harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, any red snapper outside of the open season established by the procedure in subsection (1).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red snapper. No person harvesting for commercial purposes shall harvest in or from state waters of the Atlantic Ocean, more than 2 red snapper per day. No person harvesting for commercial purposes shall harvest in or from state waters of the Gulf of America, more than 2 red snapper per day.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "3. Red snapper. No person harvesting for commercial purposes shall harvest in or from state waters of the Atlantic Ocean, more than 2 red snapper per day. No person harvesting for commercial purposes shall harvest in or from state waters of the Gulf of America, more than 2 red snapper per day.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red Snapper",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "(a) Red Snapper",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gulf IFQ vessel account requirements consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(1) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "1. Gulf IFQ vessel account requirements consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(1) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Requirement to possess IFQ Dealer Endorsement and active IFQ account consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(2) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "2. Requirement to possess IFQ Dealer Endorsement and active IFQ account consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(2) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red snapper may only be sold to dealer in possession of IFQ Endorsement consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(i) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "3. Red snapper may only be sold to dealer in possession of IFQ Endorsement consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(i) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dealer must complete landing transaction within 96 hours from time of landing reported consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "4. Dealer must complete landing transaction within 96 hours from time of landing reported consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Fisherman must validate transaction report consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "5. Fisherman must validate transaction report consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(3)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Owner or operator must provide proper landing notification consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(A) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "6. Owner or operator must provide proper landing notification consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(A) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Fishermen must land with sufficient allocation consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(A) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "7. Fishermen must land with sufficient allocation consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(A) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Landing prior to notification time is prohibited unless consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(C) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "8. Landing prior to notification time is prohibited unless consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(C) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Changes to landing notification must be submitted consistent with Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(D) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "9. Changes to landing notification must be submitted consistent with Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(i)(D) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Offloading of IFQ red snapper must occur only between 6 a.m. and 6 p.m., local time consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(ii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "10. Offloading of IFQ red snapper must occur only between 6 a.m. and 6 p.m., local time consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(ii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Transfer of IFQ red snapper dockside or at sea from one vessel to another is prohibited consistent with Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "11. Transfer of IFQ red snapper dockside or at sea from one vessel to another is prohibited consistent with Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Transaction approval codes required for transport of IFQ red snapper from landing site to dealer consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iv) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "12. Transaction approval codes required for transport of IFQ red snapper from landing site to dealer consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iv) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Acceptance by dealer of IFQ red snapper without transaction code after transport is prohibited consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iv) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "13. Acceptance by dealer of IFQ red snapper without transaction code after transport is prohibited consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(iv) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Landing of IFQ red snapper only at approved landing locations consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(v) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "14. Landing of IFQ red snapper only at approved landing locations consistent with the Federal Standard established in 50 C.F.R. \u00a7622.21(b)(5)(v) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Possession of any fish in excess of any applicable bag limit or smaller than any minimum size limit established by this chapter by any person aboard a vessel fishing in state waters constitutes a violation of this chapter. Vessels for-hire that possess aboard the vessel a valid federal Gulf of America Charter/Headboat Permit for Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b), while fishing for other species in or on state waters, may be in possession of red snapper that were legally harvested in adjacent EEZ waters during the federal season for recreational harvest by the federal for-hire component established by the National Marine Fisheries Service and published in the *Federal Register*.",
+    "section": "68B-14.006 Other Prohibitions and Exception.",
+    "context": "(1) Possession of any fish in excess of any applicable bag limit or smaller than any minimum size limit established by this chapter by any person aboard a vessel fishing in state waters constitutes a violation of this chapter. Vessels for-hire that possess aboard the vessel a valid federal Gulf of America Charter/Headboat Permit for Reef Fish pursuant to 50 C.F.R. \u00a7622.20(b), while fishing for other species in or on state waters, may be in possession of red snapper that were legally harvested in adjacent EEZ waters during the federal season for recreational harvest by the federal for-hire component established by the National Marine Fisheries Service and published in the *Federal Register*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red snapper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "2. Red snapper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Amberjack",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Amberjacks \u2013 Genus *Seriola*:",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(a) Amberjacks \u2013 Genus *Seriola*:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Amberjacks (measured in terms of fork length).",
+    "section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "context": "(1) Amberjacks (measured in terms of fork length).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Amberjacks. Except as allowed for those persons harvesting for commercial purposes pursuant to Rule 68B-14.0045, F.A.C.:",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(6) Amberjacks. Except as allowed for those persons harvesting for commercial purposes pursuant to Rule 68B-14.0045, F.A.C.:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Amberjacks.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "(a) Amberjacks.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Almaco jack",
+  "scientific_name": "Seriola rivoliana",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "Almaco jack harvested commercially from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Almaco jack \u2013 *Seriola rivoliana*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "1. Almaco jack \u2013 *Seriola rivoliana*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Almaco jack.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "1. Almaco jack.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Banded rudderfish",
+  "scientific_name": "Seriola zonata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Banded rudderfish no less than 14 inches, no greater than 22 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "5 per day",
+    "details": "Banded rudderfish and lesser amberjack. No person shall harvest from state waters, more than an aggregate bag limit of 5 banded rudderfish and lesser amberjack per day either individually or in combination, nor possess more than 5 such fish while in, on, or above the waters of the state or on any dock, pier, bridge, beach or any fishing site adjacent to such waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Banded rudderfish \u2013 *Seriola zonata*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "2. Banded rudderfish \u2013 *Seriola zonata*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Banded rudderfish.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "2. Banded rudderfish.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Greater amberjack",
+  "scientific_name": "Seriola dumerili",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "28 inches",
+    "details": "(c)1. Greater amberjack harvested recreationally from the Atlantic Ocean 28 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "34 inches",
+    "details": "Greater amberjack harvested recreationally from the Gulf of America 34 inches consistent with the Federal Standards established in 50 C.F.R. \u00a7622.37(c)(4) as of January 4, 2016.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "36 inches",
+    "details": "Greater amberjack harvested from the Gulf of America commercially 36 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "34 inches",
+    "details": "Greater amberjack harvested commercially from the Atlantic Ocean 34 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "34 inches",
+    "details": "Greater amberjack 34 inches fork length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "1 per day",
+    "details": "Greater amberjack. No person shall harvest from state waters, more than 1 greater amberjack per day, nor possess more than 1 such fish while in, on, or above the waters of the state or on any dock, pier, bridge, beach, or any fishing site adjacent to such waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "January 1 through August 31",
+    "details": "In all state waters of the Gulf of America the recreational harvest and possession of greater amberjack shall be prohibited January 1 through August 31 and from November 1 through December 31, each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.34(c) as of August 1, 2024).",
+    "source_section": "68B-14.004 Recreational Amberjack Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Greater amberjack \u2013 *Seriola dumerili*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "3. Greater amberjack \u2013 *Seriola dumerili*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "In all state waters of the Atlantic Ocean the recreational harvest and possession of greater amberjack shall be prohibited in the month of April, each year.",
+    "section": "68B-14.004 Recreational Amberjack Season.",
+    "context": "(2) In all state waters of the Atlantic Ocean the recreational harvest and possession of greater amberjack shall be prohibited in the month of April, each year.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 6-17-11, Amended 4-30-18, 10-26-23, 5-20-25.*",
+    "section": "68B-14.004 Recreational Amberjack Season.",
+    "context": "(2) In all state waters of the Atlantic Ocean the recreational harvest and possession of greater amberjack shall be prohibited in the month of April, each year.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Greater amberjack.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "3. Greater amberjack.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Lesser amberjack",
+  "scientific_name": "Seriola fasciata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Lesser amberjack no less than 14 inches, no greater than 22 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Lesser amberjack \u2013 *Seriola fasciata*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "4. Lesser amberjack \u2013 *Seriola fasciata*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Lesser amberjack.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "4. Lesser amberjack.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Black grouper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Black grouper 24 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Black grouper 24 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "1 per day",
+    "details": "Except as provided elsewhere in this rule, in all state waters of the Atlantic Ocean and all state waters of Monroe County, within the aggregate bag and possession limit established in paragraph (a), no more than 1 fish may be a gag or a black grouper. No recreational harvester may harvest in or from state waters of the Atlantic Ocean or in or from state waters of Monroe County, nor possess while in or on the waters of the Atlantic Ocean or in or on state waters of Monroe County, more than 1 such fish.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Black grouper \u2013 *Mycteroperca bonaci.*",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "2. Black grouper \u2013 *Mycteroperca bonaci.*",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gag and black grouper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(b) Gag and black grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gag, red and black grouper. In all state waters of the Gulf of America, except in all waters of Monroe County, the daily bag and possession limit for captains and crew on for-hire vessels is zero.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(d) Gag, red and black grouper. In all state waters of the Gulf of America, except in all waters of Monroe County, the daily bag and possession limit for captains and crew on for-hire vessels is zero.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Black grouper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "1. Black grouper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Black sea bass",
+  "scientific_name": "Centropristis striata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "10 inches",
+    "details": "(2)(a) Black sea bass harvested in the Gulf of America 10 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "13 inches",
+    "details": "Black sea bass harvested recreationally in the Atlantic Ocean 13 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "11 inches",
+    "details": "Black sea bass harvested commercially in the Atlantic Ocean 11 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Black sea bass 10 inches total length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic",
+    "value": "7 per day",
+    "details": "Black sea bass. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 7 black sea bass per day (consistent with the Federal Standards established in 50 C.F.R. \u00a7622.187(b)(7) as of August 12, 2016).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Black sea bass \u2013 *Centropristis striata*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "3. Black sea bass \u2013 *Centropristis striata*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "For a person to use a black sea bass trap in the Atlantic Ocean, a valid South Atlantic black sea bass pot endorsement as defined in 50 C.F.R. \u00a7622.4(a)(2)(xv) (as of January 22, 2013) and a valid commercial South Atlantic snapper-grouper unlimited permit must be issued to and possessed aboard the vessel.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "4. For a person to use a black sea bass trap in the Atlantic Ocean, a valid South Atlantic black sea bass pot endorsement as defined in 50 C.F.R. \u00a7622.4(a)(2)(xv) (as of January 22, 2013) and a valid commercial South Atlantic snapper-grouper unlimited permit must be issued to and possessed aboard the vessel.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "During the period beginning September 20 and continuing through October 4 of each year, no black sea bass trap as defined in Rule 68B-4.020 and in paragraph 68B-14.005(1)(b), F.A.C., shall be placed in state waters of the Gulf of America seaward of three nautical miles from shore.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(e) During the period beginning September 20 and continuing through October 4 of each year, no black sea bass trap as defined in Rule 68B-4.020 and in paragraph 68B-14.005(1)(b), F.A.C., shall be placed in state waters of the Gulf of America seaward of three nautical miles from shore.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A black sea bass trap must have a valid identification tag issued by the National Marine Fisheries Service attached when fished in the Atlantic Ocean. Traps shall only be used north of Latitude 27\u00b0 North in the Gulf of America and north of Latitude 28\u00b035.1' North in the Atlantic Ocean (due east of the NASA Vehicle Assembly Building, Cape Canaveral, FL). Each such trap shall comply with the following:",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(b) A black sea bass trap must have a valid identification tag issued by the National Marine Fisheries Service attached when fished in the Atlantic Ocean. Traps shall only be used north of Latitude 27\u00b0 North in the Gulf of America and north of Latitude 28\u00b035.1' North in the Atlantic Ocean (due east of the NASA Vehicle Assembly Building, Cape Canaveral, FL). Each such trap shall comply with the following:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each trap in the Atlantic Ocean shall comply with the definition of sea bass pots in 50 C.F.R. \u00a7622.2 (as of January 22, 2013).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "1. Each trap in the Atlantic Ocean shall comply with the definition of sea bass pots in 50 C.F.R. \u00a7622.2 (as of January 22, 2013).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each trap in the Gulf of America shall comply with the following specifications: (1) The outer dimensions must not exceed 2 feet in height, 2 feet in width, and 2 feet in depth or a volume of 8 cubic feet. The throat or entrance must not exceed 5 inches in height and 2 inches in width at its narrowest point.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "2. Each trap in the Gulf of America shall comply with the following specifications: (1) The outer dimensions must not exceed 2 feet in height, 2 feet in width, and 2 feet in depth or a volume of 8 cubic feet. The throat or entrance must not exceed 5 inches in height and 2 inches in width at its narrowest point.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A biodegradable panel shall be part of each trap used to take black sea bass. Each trap in the Atlantic Ocean shall comply with the degradable panel and mesh size requirements for black sea bass pots defined in 50 C.F.R. \u00a7622.40 (as of January 22, 2013). A black sea bass trap in the Gulf of America shall be considered to have a \u201cbiodegradable panel\u201d or a \u201cdegradable panel\u201d if one of the following methods is used in construction of the trap:",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "3. A biodegradable panel shall be part of each trap used to take black sea bass. Each trap in the Atlantic Ocean shall comply with the degradable panel and mesh size requirements for black sea bass pots defined in 50 C.F.R. \u00a7622.40 (as of January 22, 2013). A black sea bass trap in the Gulf of America shall be considered to have a \u201cbiodegradable panel\u201d or a \u201cdegradable panel\u201d if one of the following methods is used in construction of the trap:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap lid tie-down strap is secured to the trap at one end by a single loop of untreated jute twine. The trap lid must be secured so that when the jute degrades, the lid will no longer be securely closed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "a. The trap lid tie-down strap is secured to the trap at one end by a single loop of untreated jute twine. The trap lid must be secured so that when the jute degrades, the lid will no longer be securely closed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap lid tie-down strap is secured to the trap at one end with a corrodible loop composed of non-coated steel wire measuring 24 gauge or thinner. The trap lid must be secured so that when the loop degrades, the lid will no longer be securely closed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "b. The trap lid tie-down strap is secured to the trap at one end with a corrodible loop composed of non-coated steel wire measuring 24 gauge or thinner. The trap lid must be secured so that when the loop degrades, the lid will no longer be securely closed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap lid tie-down strap is secured to the trap at one end by an untreated pine dowel no larger than 2 inches in length by 3/8 inch in diameter. The trap lid must be secured so that when the dowel degrades, the lid will no longer be securely closed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "c. The trap lid tie-down strap is secured to the trap at one end by an untreated pine dowel no larger than 2 inches in length by 3/8 inch in diameter. The trap lid must be secured so that when the dowel degrades, the lid will no longer be securely closed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. This opening must be laced, sewn, or otherwise obstructed by a single length of untreated jute twine knotted only at each end and not tied or looped more than once around a single mesh bar. When the jute degrades, the opening in the sidewall of the trap will no longer be obstructed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "d. The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. This opening must be laced, sewn, or otherwise obstructed by a single length of untreated jute twine knotted only at each end and not tied or looped more than once around a single mesh bar. When the jute degrades, the opening in the sidewall of the trap will no longer be obstructed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. This opening must be obstructed with an untreated pine slat or slats no thicker than 3/8 inch. When the slat degrades, the opening in the sidewall of the trap will no longer be obstructed. \u201cUntreated pine\u201d means raw pine wood that has not been treated with any preservative or pine wood that has been pressure treated with no more than 0.40 pounds of chromated copper arsenate (CCA) compounds per cubic foot of wood.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "e. The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. This opening must be obstructed with an untreated pine slat or slats no thicker than 3/8 inch. When the slat degrades, the opening in the sidewall of the trap will no longer be obstructed. \u201cUntreated pine\u201d means raw pine wood that has not been treated with any preservative or pine wood that has been pressure treated with no more than 0.40 pounds of chromated copper arsenate (CCA) compounds per cubic foot of wood.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. The opening may either be laced, sewn, or otherwise obstructed by non-coated steel wire measuring 24 gauge or thinner or be obstructed with a panel of ferrous single-dipped galvanized wire mesh made of 24 gauge or thinner wire. When the wire or wire mesh degrades, the opening in the sidewall of the trap will no longer be obstructed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "f. The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. The opening may either be laced, sewn, or otherwise obstructed by non-coated steel wire measuring 24 gauge or thinner or be obstructed with a panel of ferrous single-dipped galvanized wire mesh made of 24 gauge or thinner wire. When the wire or wire mesh degrades, the opening in the sidewall of the trap will no longer be obstructed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. The opening may be obstructed with a rectangular panel made of any material, fastened to the trap at each of the four corners of the rectangle by rings made of non-coated 24 gauge or thinner wire or single strands of untreated jute twine. When the corner fasteners degrade, the panel will fall away and the opening in the sidewall of the trap will no longer be obstructed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "g. The trap contains at least one sidewall with a vertical rectangular opening no smaller in either dimension than 6 inches in height by 3 inches in width. The opening may be obstructed with a rectangular panel made of any material, fastened to the trap at each of the four corners of the rectangle by rings made of non-coated 24 gauge or thinner wire or single strands of untreated jute twine. When the corner fasteners degrade, the panel will fall away and the opening in the sidewall of the trap will no longer be obstructed.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Escape vents. All black sea bass traps shall have an unobstructed escape vent opening on at least two opposite vertical sides, excluding top and bottom, that complies with one of the following minimum sizes:",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "4. Escape vents. All black sea bass traps shall have an unobstructed escape vent opening on at least two opposite vertical sides, excluding top and bottom, that complies with one of the following minimum sizes:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A rectangular vent, 1.125 inches (2.9 cm) by 5.75 inches (14.6 cm).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "a. A rectangular vent, 1.125 inches (2.9 cm) by 5.75 inches (14.6 cm).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A circular vent, 2 inches (5.1 cm) in diameter.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "b. A circular vent, 2 inches (5.1 cm) in diameter.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A square vent with sides of 1.75 inches (4.4 cm) measured inside the square.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "c. A square vent with sides of 1.75 inches (4.4 cm) measured inside the square.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Trap marking requirements.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "5. Trap marking requirements.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each black sea bass trap used for harvesting black sea bass shall have the trap owner\u2019s saltwater products license number permanently attached. Each buoy attached to such trap shall have the letter \u201cB\u201d and the owner\u2019s saltwater products license number affixed to it in legible figures at least 1.5 inches high.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "a. Each black sea bass trap used for harvesting black sea bass shall have the trap owner\u2019s saltwater products license number permanently attached. Each buoy attached to such trap shall have the letter \u201cB\u201d and the owner\u2019s saltwater products license number affixed to it in legible figures at least 1.5 inches high.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each black sea bass trap in the water or onboard a vessel in the Atlantic Ocean must have a valid identification tag issued by National Marine Fisheries Service attached pursuant to 50 C.F.R. \u00a7622.40(d)(1)(i)(D) (as of January 22, 2013).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "b. Each black sea bass trap in the water or onboard a vessel in the Atlantic Ocean must have a valid identification tag issued by National Marine Fisheries Service attached pursuant to 50 C.F.R. \u00a7622.40(d)(1)(i)(D) (as of January 22, 2013).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A buoy or time-release buoy shall be attached to each black sea bass trap or at each end of a weighted trap trotline. The buoy shall be constructed of styrofoam, cork, molded polyvinyl chloride, or molded polystyrene, be of sufficient strength and buoyancy to float, and be either white in color or the same color as the owner\u2019s blue crab or stone crab buoy colors. Buoys shall be either spherical in shape with a diameter no smaller than 6 inches or some other shape so long as it is no shorter than 10 inches in the longest dimension and the width at some point exceeds 5 inches. No more than 5 feet of any buoy line attached to a buoy used to mark a black sea bass trap or attached to a trotline shall float on the surface of the water.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "c. A buoy or time-release buoy shall be attached to each black sea bass trap or at each end of a weighted trap trotline. The buoy shall be constructed of styrofoam, cork, molded polyvinyl chloride, or molded polystyrene, be of sufficient strength and buoyancy to float, and be either white in color or the same color as the owner\u2019s blue crab or stone crab buoy colors. Buoys shall be either spherical in shape with a diameter no smaller than 6 inches or some other shape so long as it is no shorter than 10 inches in the longest dimension and the width at some point exceeds 5 inches. No more than 5 feet of any buoy line attached to a buoy used to mark a black sea bass trap or attached to a trotline shall float on the surface of the water.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "From November 15 through April 15, buoy lines attached to black sea bass traps fished or possessed in or on state waters north of Latitude 29\u00b000' North in the Atlantic Ocean shall comply with the marking, weak link, and breaking strength requirements in adjacent federal waters pursuant to 50 C.F.R. \u00a7622.189(g) (as of January 30, 2017). From December 1 to March 31, buoy lines attached to black sea bass traps fished or possessed in or on state waters south of Latitude 29\u00b000' North to Latitude 28\u00b035.1' North in the Atlantic Ocean shall comply with the marking, weak link, and breaking strength requirements in adjacent federal waters pursuant to 50 C.F.R. \u00a7622.189(g) (as of March 21, 2017).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "d. From November 15 through April 15, buoy lines attached to black sea bass traps fished or possessed in or on state waters north of Latitude 29\u00b000' North in the Atlantic Ocean shall comply with the marking, weak link, and breaking strength requirements in adjacent federal waters pursuant to 50 C.F.R. \u00a7622.189(g) (as of January 30, 2017). From December 1 to March 31, buoy lines attached to black sea bass traps fished or possessed in or on state waters south of Latitude 29\u00b000' North to Latitude 28\u00b035.1' North in the Atlantic Ocean shall comply with the marking, weak link, and breaking strength requirements in adjacent federal waters pursuant to 50 C.F.R. \u00a7622.189(g) (as of March 21, 2017).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Each black sea bass trap used in state waters shall have a back panel (the side of the trap opposite the entrance) with mesh that is at least 2 inches between sides of the meshes, based on centerline measurements between opposite, parallel wires or netting strands.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "6. Each black sea bass trap used in state waters shall have a back panel (the side of the trap opposite the entrance) with mesh that is at least 2 inches between sides of the meshes, based on centerline measurements between opposite, parallel wires or netting strands.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "In the Atlantic Ocean, black sea bass traps shall be removed from the water at the conclusion of each trip.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "7. In the Atlantic Ocean, black sea bass traps shall be removed from the water at the conclusion of each trip.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Black sea bass traps used in state waters shall be removed from the water once the commercial quota is met and the season is closed.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "8. Black sea bass traps used in state waters shall be removed from the water once the commercial quota is met and the season is closed.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Gag",
+  "scientific_name": "Mycteroperca microlepis",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Gag 24 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Gag \u2013 *Mycteroperca microlepis*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "5. Gag \u2013 *Mycteroperca microlepis*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dehooking devices. At least one dehooking device is required and must be used to remove hooks embedded in Gulf reef fish with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes and styles used in the Gulf reef fish fishery.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(b) Dehooking devices. At least one dehooking device is required and must be used to remove hooks embedded in Gulf reef fish with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes and styles used in the Gulf reef fish fishery.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dehooking devices. At least one dehooking device is required and must be used as needed to remove hooks embedded in Atlantic reef fish with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes and styles used in the Atlantic reef fish fishery.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(c) Dehooking devices. At least one dehooking device is required and must be used as needed to remove hooks embedded in Atlantic reef fish with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes and styles used in the Atlantic reef fish fishery.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Red grouper",
+  "scientific_name": "Epinephelus morio",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "(d)1. Red grouper harvested recreationally statewide and commercially from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "18 inches",
+    "details": "Red grouper harvested commercially from the Gulf of America 18 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Red grouper 18 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "2 per day",
+    "details": "Red grouper. Except as provided elsewhere in this rule, in all state waters of the Gulf of America, except in all waters of Monroe County, within the the aggregate bag and possession limit established in paragraph (2)(a), no more than 2 fish may be red grouper (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(2) as of May 7, 2015). No recreational harvester may harvest in or from state waters of the Gulf of America, nor possess while in or on the waters of the Gulf of America, except in all waters of Monroe County, more than 2 red grouper.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Red grouper \u2013 *Epinephelus morio*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "8. Red grouper \u2013 *Epinephelus morio*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red grouper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "3. Red grouper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Scamp",
+  "scientific_name": "Mycteroperca phenax",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic (incl. Monroe)",
+    "value": "20 inches",
+    "details": "(e)1. Scamp harvested from the Atlantic Ocean and all waters of Monroe County 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "16 inches",
+    "details": "Scamp harvested from the Gulf of America except from all waters of Monroe County 16 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "16 inches",
+    "details": "Scamp 16 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Scamp \u2013 *Mycteroperca phenax*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "12. Scamp \u2013 *Mycteroperca phenax*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Snowy grouper",
+  "scientific_name": "Epinephelus niveatus",
+  "regulations": [
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "May 1 through June 30",
+    "details": "Snowy Grouper Open Season. In all state waters of the Atlantic Ocean, including all waters of Monroe County, the open season for the recreational harvest and possession of snowy grouper shall be May 1 through June 30 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(8) as of January 2, 2024).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "January 1 through April 30",
+    "details": "Snowy Grouper Closed Season. Except for persons harvesting snowy grouper for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., in all state waters of the Atlantic Ocean, including all waters of Monroe County, the recreational harvest and possession of snowy grouper shall be prohibited from January 1 through April 30 and July 1 through December 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(8) as of January 2, 2024).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Snowy grouper \u2013 *Epinephelus niveatus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "13. Snowy grouper \u2013 *Epinephelus niveatus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snowy grouper. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean and all state waters of Monroe County, nor possess while in or on state waters of the Atlantic Ocean and all state waters of Monroe County, more than one snowy grouper per day, and no more than one snowy grouper shall be possessed aboard any vessel in or on state waters of the Atlantic Ocean and all state waters of Monroe County at any time (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(ii) as of January 2, 2024). Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(f) Snowy grouper. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean and all state waters of Monroe County, nor possess while in or on state waters of the Atlantic Ocean and all state waters of Monroe County, more than one snowy grouper per day, and no more than one snowy grouper shall be possessed aboard any vessel in or on state waters of the Atlantic Ocean and all state waters of Monroe County at any time (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(ii) as of January 2, 2024). Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Snowy Grouper.",
+    "section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "context": "(4) Snowy Grouper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Speckled hind",
+  "scientific_name": "Epinephelus drummondhayi",
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Speckled hind \u2013 *Epinephelus drummondhayi*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "14. Speckled hind \u2013 *Epinephelus drummondhayi*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Warsaw grouper",
+  "scientific_name": "Epinephelus nigritus",
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Warsaw grouper \u2013 *Epinephelus nigritus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "15. Warsaw grouper \u2013 *Epinephelus nigritus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Speckled hind and Warsaw grouper. No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than one speckled hind or more than one Warsaw grouper per day, and no more than one of each species shall be possessed aboard any vessel in or on state waters, at any time. Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(e) Speckled hind and Warsaw grouper. No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than one speckled hind or more than one Warsaw grouper per day, and no more than one of each species shall be possessed aboard any vessel in or on state waters, at any time. Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Speckled hind and Warsaw grouper. No person shall harvest in or from state waters any speckled hind or Warsaw grouper for commercial purposes and the purchase, sale, or exchange of such fish is prohibited.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "2. Speckled hind and Warsaw grouper. No person shall harvest in or from state waters any speckled hind or Warsaw grouper for commercial purposes and the purchase, sale, or exchange of such fish is prohibited.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Yellowfin grouper",
+  "scientific_name": "Mycteroperca venenosa",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowfin grouper 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowfin grouper 20 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Yellowfin grouper \u2013 *Mycteroperca venenosa*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "17. Yellowfin grouper \u2013 *Mycteroperca venenosa*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Yellowmouth grouper",
+  "scientific_name": "Mycteroperca interstitialis",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowmouth grouper 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "January 1 through April 30",
+    "details": "In all state waters of the Atlantic Ocean, including all waters of Monroe County, the closed season for the recreational harvest and possession of gag grouper, black grouper, red grouper, yellowfin grouper, yellowmouth grouper, rock hind, red hind, scamp, coney, and graysby shall be from January 1 through April 30 each year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Yellowmouth grouper \u2013 *Mycteroperca interstitialis*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "18. Yellowmouth grouper \u2013 *Mycteroperca interstitialis*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Minimum size limits do not apply to the possession, purchase, sale, or exchange of the following species that have been imported from another state or foreign country: almaco jack, banded rudderfish, lesser amberjack, yellowmouth grouper, or red porgy.",
+    "section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "context": "(2) Minimum size limits do not apply to the possession, purchase, sale, or exchange of the following species that have been imported from another state or foreign country: almaco jack, banded rudderfish, lesser amberjack, yellowmouth grouper, or red porgy.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "For a person aboard a vessel, for which a commercial vessel permit for Gulf reef fish has been issued, to fish for, possess, or land red snapper, red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish regardless where harvested or possessed, commercial individiual fishing quota (IFQ) regulations, as defined in Rule 68B-14.0046, F.A.C., shall apply.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "3. For a person aboard a vessel, for which a commercial vessel permit for Gulf reef fish has been issued, to fish for, possess, or land red snapper, red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish regardless where harvested or possessed, commercial individiual fishing quota (IFQ) regulations, as defined in Rule 68B-14.0046, F.A.C., shall apply.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "During the months of January, February, March, and April each year, the harvest, possession, or landing for commercial purposes, and the purchase, sale, or exchange, of gag grouper, black grouper, red grouper, yellowfin grouper, yellowmouth grouper, rock hind, red hind, scamp, coney, and graysby harvested from state waters of the Atlantic Ocean and from all state waters of Monroe County, is prohibited.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "(d) During the months of January, February, March, and April each year, the harvest, possession, or landing for commercial purposes, and the purchase, sale, or exchange, of gag grouper, black grouper, red grouper, yellowfin grouper, yellowmouth grouper, rock hind, red hind, scamp, coney, and graysby harvested from state waters of the Atlantic Ocean and from all state waters of Monroe County, is prohibited.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "For a person aboard a vessel, for which a commercial vessel permit for Gulf reef fish has been issued or is required to fish for, possess, or land red snapper, red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish regardless where harvested or possessed, the following requirements, as defined in 50 C.F.R. \u00a7622.21 and 50 C.F.R. \u00a7622.22 for the Gulf Individual Fishing Quota (IFQ) programs shall apply:",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "(1) For a person aboard a vessel, for which a commercial vessel permit for Gulf reef fish has been issued or is required to fish for, possess, or land red snapper, red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish regardless where harvested or possessed, the following requirements, as defined in 50 C.F.R. \u00a7622.21 and 50 C.F.R. \u00a7622.22 for the Gulf Individual Fishing Quota (IFQ) programs shall apply:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Groupers and tilefishes (red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "(b) Groupers and tilefishes (red grouper, gag grouper, black grouper, scamp, yellowfin grouper, yellowmouth grouper, yellowedge grouper, snowy grouper, goldface tilefish, blueline tilefish, and golden tilefish).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gulf IFQ vessel account requirements consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(1) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "1. Gulf IFQ vessel account requirements consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(1) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Requirement to possess IFQ Dealer Endorsement and active IFQ account consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(2) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "2. Requirement to possess IFQ Dealer Endorsement and active IFQ account consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(2) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dealer must complete landing transaction within 96 hours from time of landing reported consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "4. Dealer must complete landing transaction within 96 hours from time of landing reported consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Fisherman must validate transaction report consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "5. Fisherman must validate transaction report consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Owner or operator must provide proper landing notification consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(A) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "6. Owner or operator must provide proper landing notification consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(A) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Fishermen must land with sufficient allocation consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(A) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "7. Fishermen must land with sufficient allocation consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(A) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Landing prior to notification time is prohibited unless consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(C) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "8. Landing prior to notification time is prohibited unless consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(C) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Changes to landing notification must be submitted consistent with Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(D) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "9. Changes to landing notification must be submitted consistent with Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(i)(D) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Cubera snapper",
+  "scientific_name": "Lutjanus cyanopterus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Cubera snapper 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Cubera snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "2 per day",
+    "details": "No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 2 cubera snapper 30 inches in total length or larger per day, and no more than 2 such cubera snapper shall be possessed aboard any vessel in or on state waters at any time. Such larger cubera snapper shall not be included in the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Cubera snapper \u2013 *Lutjanus cyanopterus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "3. Cubera snapper \u2013 *Lutjanus cyanopterus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Cubera snapper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(f) Cubera snapper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Cubera snapper of a total length less than thirty inches (30'') shall be included in the aggregate snapper bag and possession limit established in paragraph (a), and the exception provided in subsection (9).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "1. Cubera snapper of a total length less than thirty inches (30'') shall be included in the aggregate snapper bag and possession limit established in paragraph (a), and the exception provided in subsection (9).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Cubera snapper. No person harvesting for commercial purposes shall harvest in or from state waters more than 2 cubera snapper 30 inches in total length or larger per day and no more than 2 such cubera snapper shall be possessed aboard any vessel in or on state waters, at any time.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "1. Cubera snapper. No person harvesting for commercial purposes shall harvest in or from state waters more than 2 cubera snapper 30 inches in total length or larger per day and no more than 2 such cubera snapper shall be possessed aboard any vessel in or on state waters, at any time.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Lane snapper",
+  "scientific_name": "Lutjanus synagris",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "8 inches",
+    "details": "Lane snapper 8 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "8 inches",
+    "details": "Lane snapper 8 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Lane snapper \u2013 *Lutjanus synagris*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "6. Lane snapper \u2013 *Lutjanus synagris*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gulf lane snapper. Lane snapper harvested in state waters of the Gulf of America shall not be subject to nor counted for purposes of determining compliance with the bag and possession limits established in paragraph (a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(e) Gulf lane snapper. Lane snapper harvested in state waters of the Gulf of America shall not be subject to nor counted for purposes of determining compliance with the bag and possession limits established in paragraph (a).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Mutton snapper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Mutton snapper 18 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Mutton snapper 18 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "5 per day",
+    "details": "Mutton snapper. No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 mutton snapper per day. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "July 1 through March 31",
+    "details": "Mutton snapper. From July 1 through March 31 of each year, no person harvesting for commercial purposes in Atlantic state waters shall possess more than 500 pounds of mutton snapper per day or per trip, whichever is more restrictive. From April 1 through June 30 of each year, no person harvesting for commercial purposes in Atlantic state waters shall possess more than 5 mutton snapper per day or 5 mutton snapper per trip, whichever is more restrictive.",
+    "source_section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "harvest_type": "Commercial"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Mutton snapper \u2013 *Lutjanus analis.*",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "8. Mutton snapper \u2013 *Lutjanus analis.*",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Mutton snapper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "1. Mutton snapper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Silk snapper",
+  "scientific_name": "Lutjanus vivanus",
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Silk snapper \u2013 *Lutjanus vivanus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "12. Silk snapper \u2013 *Lutjanus vivanus*.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Vermilion snapper",
+  "scientific_name": "Rhomboplites aurorubens",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "10 inches",
+    "details": "Vermilion snapper harvested in the Gulf of America 10 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "12 inches",
+    "details": "Vermilion snapper harvested from the Atlantic Ocean 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Vermilion snapper 10 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "5 per day",
+    "details": "Vermilion snapper. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 5 vermilion snapper per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(5) as of January 16, 2013). No recreational harvester shall harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, more than 10 vermilion snapper per day. Such bag and possession shall not be counted for purposes of the aggregate snapper bag and possession limits prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Vermilion snapper \u2013 *Rhomboplites aurorubens*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "13. Vermilion snapper \u2013 *Rhomboplites aurorubens*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Vermilion snapper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "3. Vermilion snapper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Yellowtail snapper",
+  "scientific_name": "Ocyrus chrysurus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Yellowtail snapper 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Yellowtail snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Yellowtail snapper \u2013 *Ocyrus chrysurus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "15. Yellowtail snapper \u2013 *Ocyrus chrysurus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 12-31-98, Amended 3-1-99, Formerly 46-14.0035, Amended 1-1-00, 1-1-01, 1-1-01, 1-1-03, 9-16-05, 7-1-06, 7-1-07, 4-1-08, 1-6-09, 8-27-09, 3-23-12, 6-10-13, 7-9-15, 1-4-16, 6-1-16, 7-1-16, 11-17-16, 1-1-17, 8-24-17, 1-16-18, 7-23-18, 1-15-19, 7-1-19, 7-1-20, 7-1-22, 10-26-23.*",
+    "section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "context": "(l) Yellowtail snapper 12 inches.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Non-stainless steel circle hooks. Non-stainless steel circle hooks are required to be used on hook and line gear when fishing with natural baits. \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape. Non-stainless steel J-hooks may be used instead of circle hooks when harvesting yellowtail snapper for commercial purposes with natural baits in the Gulf of America south of Latitude 25\u00b009\u2019 North (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.30(a) as of March 13, 2017).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(a) Non-stainless steel circle hooks. Non-stainless steel circle hooks are required to be used on hook and line gear when fishing with natural baits. \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape. Non-stainless steel J-hooks may be used instead of circle hooks when harvesting yellowtail snapper for commercial purposes with natural baits in the Gulf of America south of Latitude 25\u00b009\u2019 North (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.30(a) as of March 13, 2017).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Yellowtail snapper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "4. Yellowtail snapper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Gray triggerfish",
+  "scientific_name": "Balistes capriscus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "12 inches",
+    "details": "Except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park, Gray triggerfish harvested in the Atlantic Ocean 12 inches fork length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "14 inches",
+    "details": "(b)1. Gray triggerfish harvested commercially in the Gulf of America 14 inches fork length (consistent with Federal Standard established in 50 C.F.R. \u00a7622.37(c)(1)(i) as of January 16, 2018).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "15 inches",
+    "details": "Gray triggerfish harvested recreationally in the Gulf of America 15 inches fork length (consistent with Federal Standard established in 50 C.F.R. \u00a7622.37(c)(1)(ii) as of January 16, 2018).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray triggerfish. 12 inches fork length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic",
+    "value": "10 per day",
+    "details": "Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean nor possess in or on the state waters of the Atlantic Ocean more than 10 gray triggerfish at any time.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Gray triggerfish \u2013 *Balistes capriscus*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(d) Gray triggerfish \u2013 *Balistes capriscus*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gray triggerfish.",
+    "section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "context": "(3) Gray triggerfish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gray Triggerfish.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(8) Gray Triggerfish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Gulf of America nor possess in or on the state waters of the Gulf of America more than one gray triggerfish at any time (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(5) as of June 10, 2013).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(a) Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Gulf of America nor possess in or on the state waters of the Gulf of America more than one gray triggerfish at any time (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(5) as of June 10, 2013).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Gray triggerfish.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "(b) Gray triggerfish.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Hogfish",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "16 inches",
+    "details": "(5)(a) Hogfish harvested from all waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America 16 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.185(c)(3)(ii) as of August 24, 2017).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "14 inches",
+    "details": "Hogfish harvested north of 25\u00b009' North Latitude in the Gulf of America 14 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.37(c)(2) as of August 24, 2017).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Hogfish 14 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.37(c)(2) as of August 24, 2017).",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "1 per day",
+    "details": "In the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 1 hogfish per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(3)(ii) as of August 24, 2017).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf",
+    "value": "5 per day",
+    "details": "In the Gulf of America north of 25\u00b009' North Latitude, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 hogfish per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(7) as of August 24, 2017).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf & Atlantic",
+    "value": "May 1 through October 31",
+    "details": "Hogfish Open Seasons. In all state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, the season for the recreational harvest and possession of hogfish shall be May 1 through October 31 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(4) as of August 24, 2017).",
+    "source_section": "68B-14.0042 Recreational Hogfish Season.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf & Atlantic",
+    "value": "January 1 through April 30",
+    "details": "Hogfish Closed Seasons. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, nor possess in or on state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, any hogfish from January 1 through April 30 and November 1 through December 31 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(4) as of August 24, 2017).",
+    "source_section": "68B-14.0042 Recreational Hogfish Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Hogfish \u2013 *Lachnolaimus maximus.*",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(e) Hogfish \u2013 *Lachnolaimus maximus.*",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Hogfish.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(3) Hogfish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 8-24-17, Amended 7-1-19, 5-5-24.*",
+    "section": "68B-14.0042 Recreational Hogfish Season.",
+    "context": "(2) Hogfish Closed Seasons. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, nor possess in or on state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, any hogfish from January 1 through April 30 and November 1 through December 31 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(4) as of August 24, 2017).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Hogfish.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "(d) Hogfish.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Red porgy",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "14 inches",
+    "details": "Red porgy harvested in waters of the Atlantic Ocean 14 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "May 1 through June 30",
+    "details": "Red Porgy Open Season. In all state waters of the Atlantic Ocean, the open season for the recreational harvest and possession of red porgy shall be May 1 through June 30 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(9) as of January 19, 2023).",
+    "source_section": "68B-14.0043 Recreational Red Porgy Season.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "January 1 through April 30",
+    "details": "Red Porgy Closed Season. Except for persons harvesting red porgy for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., in all state waters of the Atlantic, the recreational harvest and possession of red porgy shall be prohibited from January 1 through April 30 and July 1 through December 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(9) as of January 19, 2023).",
+    "source_section": "68B-14.0043 Recreational Red Porgy Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Red porgy \u2013 *Pagrus pagrus.*",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(f) Red porgy \u2013 *Pagrus pagrus.*",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Red porgy. No recreational harvester shall harvest from state waters of the Atlantic Ocean more than one red porgy per day, nor possess more than one such fish (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(7) as of January 19, 2023) while in, on, or above state waters of the Atlantic Ocean or on any dock, pier, bridge, beach, or any fishing site adjacent to such waters.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(5) Red porgy. No recreational harvester shall harvest from state waters of the Atlantic Ocean more than one red porgy per day, nor possess more than one such fish (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(7) as of January 19, 2023) while in, on, or above state waters of the Atlantic Ocean or on any dock, pier, bridge, beach, or any fishing site adjacent to such waters.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 4-1-23.*",
+    "section": "68B-14.0043 Recreational Red Porgy Season.",
+    "context": "(2) Red Porgy Closed Season. Except for persons harvesting red porgy for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., in all state waters of the Atlantic, the recreational harvest and possession of red porgy shall be prohibited from January 1 through April 30 and July 1 through December 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(9) as of January 19, 2023).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Golden tilefish",
+  "scientific_name": "Lopholatilus chamaeleonticeps",
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Golden tilefish \u2013 *Lopholatilus chamaeleonticeps*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(g) Golden tilefish \u2013 *Lopholatilus chamaeleonticeps*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Golden tilefish. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean nor possess in or on the state waters of the Atlantic Ocean more than one golden tilefish per person per day. Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (2)(a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(a) Golden tilefish. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean nor possess in or on the state waters of the Atlantic Ocean more than one golden tilefish per person per day. Such fish shall be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (2)(a).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Blueline tilefish",
+  "scientific_name": "Caulolatilus microps",
+  "regulations": [
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "May 1 through August 31",
+    "details": "Blueline Tilefish Open Seasons. In all state waters of the Atlantic Ocean and all waters of Monroe County, the open season for the recreational harvest and possession of blueline tilefish shall be May 1 through August 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(7) as of June 15, 2020).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "September 1 through April 30",
+    "details": "Blueline Tilefish Closed Seasons. No recreational harvester shall harvest in or from all state waters of the Atlantic Ocean and all waters of Monroe County, nor possess in or on all state waters of the Atlantic Ocean and all state waters of Monroe County, any blueline tilefish from September 1 through April 30 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(7) as of June 15, 2020).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Blueline tilefish \u2013 *Caulolatilus microps*.",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(h) Blueline tilefish \u2013 *Caulolatilus microps*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const., Chapter 83-134, Laws of Fla., as amended by Chapter 84-121, Laws of Fla. Law Implemented Art. IV, Sec. 9, Fla. Const., Chapter 83-134, Laws of Fla., as amended by Chapter 84-121, Laws of Fla. History\u2013New 7-29-85, Amended 12-11-86, 2-1-90, 12-31-92, 3-31-94, 12-31-98, Formerly 46-14.001, Amended 1-1-00, 1-1-03, 7-1-07, 7-1-16, 7-1-19, 4-1-20.*",
+    "section": "68B-14.001** **Purpose and Intent, Designation as Restricted Species.",
+    "context": "(h) Blueline tilefish \u2013 *Caulolatilus microps*.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Blueline tilefish.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(b) Blueline tilefish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Bag limit. Except for the closed season in paragraph 68B-14.0039(54)(b), F.A.C., no recreational harvester shall harvest in or from state waters of the Atlantic Ocean and all waters of Monroe County, nor possess in or on the state waters of the Atlantic Ocean and all waters of Monroe County more than two blueline tilefish per person per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(iv) as of December 7, 2023). Such fish shall be counted for purposes of the aggregate grouper bag and possession limit for the Atlantic Ocean and all waters of Monroe County prescribed in paragraph (2)(a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "1. Bag limit. Except for the closed season in paragraph 68B-14.0039(54)(b), F.A.C., no recreational harvester shall harvest in or from state waters of the Atlantic Ocean and all waters of Monroe County, nor possess in or on the state waters of the Atlantic Ocean and all waters of Monroe County more than two blueline tilefish per person per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(iv) as of December 7, 2023). Such fish shall be counted for purposes of the aggregate grouper bag and possession limit for the Atlantic Ocean and all waters of Monroe County prescribed in paragraph (2)(a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Captain and crew limit. The daily bag and possession limit of for captain and crew on headboat or charter vessels in or on state waters of the Atlantic Ocean and all waters of Monroe County is zero (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(iv) as of December 7, 2023).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "2. Captain and crew limit. The daily bag and possession limit of for captain and crew on headboat or charter vessels in or on state waters of the Atlantic Ocean and all waters of Monroe County is zero (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(2)(iv) as of December 7, 2023).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 1-6-09, Amended 8-27-09, 1-19-10, 6-17-11, 3-23-12, 5-9-13, 10-31-13, 6-1-16, 7-1-16, 8-31-17, 1-1-21, 7-1-22, 1-1-23, 2-25-24, 5-5-24.*",
+    "section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "context": "(b) Blueline Tilefish Closed Seasons. No recreational harvester shall harvest in or from all state waters of the Atlantic Ocean and all waters of Monroe County, nor possess in or on all state waters of the Atlantic Ocean and all state waters of Monroe County, any blueline tilefish from September 1 through April 30 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(7) as of June 15, 2020).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Goliath grouper",
+  "scientific_name": "Epinephelus itajara",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Goliath grouper no less than 24 inches, no greater than 36 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Statewide",
+    "value": "March 1 through May 31",
+    "details": "Goliath Grouper Open Season. In all areas open to harvest of goliath grouper as provided in Rule 68B-14.008, F.A.C., the open season for the recreational harvest of goliath grouper shall be March 1 through May 31 each year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Statewide",
+    "value": "Closed",
+    "details": "Goliath Grouper Closed Season. No person shall harvest or land from Florida Waters a goliath grouper from June 1 through the last day of February of the following year. Except as provided in Rule 68B-14.0091, F.A.C., no person shall possess a goliath grouper from June 1 through the last day of February of the following year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "\u201cGoliath grouper\u201d means any fish of the species *Epinephelus itajara*, or any part thereof.",
+    "section": "68B-14.002 Definitions.",
+    "context": "(5) \u201cGoliath grouper\u201d means any fish of the species *Epinephelus itajara*, or any part thereof.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "No person shall purchase or sell a Nassau grouper or goliath grouper or possess a Nassau grouper or goliath grouper for either purpose.",
+    "section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "context": "(3) No person shall purchase or sell a Nassau grouper or goliath grouper or possess a Nassau grouper or goliath grouper for either purpose.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Goliath grouper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(h) Goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Except as provided in Rule 68B-14.0091, F.A.C., no person shall harvest or land a goliath grouper from Florida Waters or possess a goliath grouper.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "1. Except as provided in Rule 68B-14.0091, F.A.C., no person shall harvest or land a goliath grouper from Florida Waters or possess a goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A recreational harvester who meets the requirements of subsection 68B-14.0091(1), F.A.C., shall not harvest or land from Florida Waters more than one goliath grouper per open harvest season. Such person may not possess more than one goliath grouper. Such fish shall not be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "2. A recreational harvester who meets the requirements of subsection 68B-14.0091(1), F.A.C., shall not harvest or land from Florida Waters more than one goliath grouper per open harvest season. Such person may not possess more than one goliath grouper. Such fish shall not be counted for purposes of the aggregate grouper bag and possession limit prescribed in paragraph (a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The purchase, sale, or exchange of any goliath grouper is prohibited.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "3. The purchase, sale, or exchange of any goliath grouper is prohibited.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Exception. The exceptions provided in paragraphs (9)(a)-(d) below do not apply to red porgy harvested from the Atlantic Ocean nor goliath grouper harvested from Florida Waters.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(9) Exception. The exceptions provided in paragraphs (9)(a)-(d) below do not apply to red porgy harvested from the Atlantic Ocean nor goliath grouper harvested from Florida Waters.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Any person harvesting pursuant to the bag limits of this rule and who has fished for more than one day, may possess double the bag limit once such person has landed the fish, departed the fishing site and is no longer within 100 yards of any state waters, docks, fishing piers, or other fishing sites.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(a) Any person harvesting pursuant to the bag limits of this rule and who has fished for more than one day, may possess double the bag limit once such person has landed the fish, departed the fishing site and is no longer within 100 yards of any state waters, docks, fishing piers, or other fishing sites.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Consistent with Federal Standards in the Atlantic Ocean, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a charter vessel or headboat on a vessel for hire trip that spans more than 24 hours may possess no more than two daily bag limits if each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the length of the trip (consistent with requirements established in 50 C.F.R. \u00a7622.187(c)(1)(i) as of March 26, 2021).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(b) Consistent with Federal Standards in the Atlantic Ocean, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a charter vessel or headboat on a vessel for hire trip that spans more than 24 hours may possess no more than two daily bag limits if each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the length of the trip (consistent with requirements established in 50 C.F.R. \u00a7622.187(c)(1)(i) as of March 26, 2021).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Consistent with Federal Standards in the Atlantic Ocean, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a headboat on a vessel for hire trip that spans more than 48 hours and can document that fishing was conducted on at least three days may possess no more than three daily bag limits if each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the length of the trip (consistent with requirements established in 50 C.F.R.\u00a7622.187(c)(1)(ii) as of March 26, 2021).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(c) Consistent with Federal Standards in the Atlantic Ocean, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a headboat on a vessel for hire trip that spans more than 48 hours and can document that fishing was conducted on at least three days may possess no more than three daily bag limits if each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the length of the trip (consistent with requirements established in 50 C.F.R.\u00a7622.187(c)(1)(ii) as of March 26, 2021).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Consistent with Federal Standards in the Gulf of America, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a charter vessel or headboat on a vessel for hire trip that spans more than 30 hours may possess, at any time during the trip, no more than two daily bag limits, provided that the vessel has two licensed operators aboard, and each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the date and time of departure and length of the trip (consistent with requirements established in 50 C.F.R.\u00a7622.38(c) as of March 26, 2021).",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(d) Consistent with Federal Standards in the Gulf of America, any person harvesting pursuant to the bag limits of this rule, who has fished aboard a charter vessel or headboat on a vessel for hire trip that spans more than 30 hours may possess, at any time during the trip, no more than two daily bag limits, provided that the vessel has two licensed operators aboard, and each passenger is issued and has in possession a receipt issued on behalf of the vessel that verifies the date and time of departure and length of the trip (consistent with requirements established in 50 C.F.R.\u00a7622.38(c) as of March 26, 2021).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Goliath Grouper.",
+    "section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "context": "(3) Goliath Grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Nassau grouper and Goliath grouper. No person harvesting for commercial purposes shall harvest in or from state waters, nor possess while in or on the waters of the state, or land, any Nassau grouper, or goliath grouper. The purchase, sale, or exchange of any Nassau grouper or goliath grouper is prohibited.",
+    "section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "context": "1. Nassau grouper and Goliath grouper. No person harvesting for commercial purposes shall harvest in or from state waters, nor possess while in or on the waters of the state, or land, any Nassau grouper, or goliath grouper. The purchase, sale, or exchange of any Nassau grouper or goliath grouper is prohibited.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Descending device or venting tool. While harvesting or attempting to harvest, including catch and release, in or from Florida waters the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, persons on board a vessel must be able to access a venting tool or a descending device that is rigged and ready to use. When releasing a fish that is exhibiting signs of barotrauma a harvester must use a venting tool to release gases from the swim bladder of the fish or a descending device to quickly return the fish to depth. The descending device or venting tool must be properly assembled and ready for use prior to harvest or attempting to harvest. The descending device must not be stowed and all tools shall be easily within reach to quickly release a fish that is exhibiting signs of barotrauma.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(3) Descending device or venting tool. While harvesting or attempting to harvest, including catch and release, in or from Florida waters the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, persons on board a vessel must be able to access a venting tool or a descending device that is rigged and ready to use. When releasing a fish that is exhibiting signs of barotrauma a harvester must use a venting tool to release gases from the swim bladder of the fish or a descending device to quickly return the fish to depth. The descending device or venting tool must be properly assembled and ready for use prior to harvest or attempting to harvest. The descending device must not be stowed and all tools shall be easily within reach to quickly release a fish that is exhibiting signs of barotrauma.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The descending device must be properly attached to a minimum of 16-ounce (454-gram) weight and a minimum of a 60 foot (15.2-m) length of line.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(a) The descending device must be properly attached to a minimum of 16-ounce (454-gram) weight and a minimum of a 60 foot (15.2-m) length of line.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The descending device may either attach to a fish\u2019s mouth or be a container that will retain a fish while it is lowered to depth. The device must be capable of releasing a fish automatically, by actions of the operator or the device, or by allowing a fish to escape on its own when at depth.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(b) The descending device may either attach to a fish\u2019s mouth or be a container that will retain a fish while it is lowered to depth. The device must be capable of releasing a fish automatically, by actions of the operator or the device, or by allowing a fish to escape on its own when at depth.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Required gear in the Gulf reef fish fishery. For a person on board a vessel harvesting or attempting to harvest, including catch and release, the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, the vessel must possess on board and such person must use the gear specified in paragraphs (a) and (b).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(4) Required gear in the Gulf reef fish fishery. For a person on board a vessel harvesting or attempting to harvest, including catch and release, the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, the vessel must possess on board and such person must use the gear specified in paragraphs (a) and (b).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Required gear in the Atlantic Ocean reef fish fishery. For a person on board a vessel harvesting or attempting to harvest, including catch and release, the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, the vessel must possess on board and such person must use the gear specified in paragraphs (a), (b), and (c).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(5) Required gear in the Atlantic Ocean reef fish fishery. For a person on board a vessel harvesting or attempting to harvest, including catch and release, the species listed in subsection 68B-14.001(2), F.A.C., as well as goliath grouper and Nassau grouper, the vessel must possess on board and such person must use the gear specified in paragraphs (a), (b), and (c).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Non-stainless-steel circle hooks north of 28\u00b0 N. latitude. Non-stainless-steel circle hooks are required to be used on hook and line gear when fishing with natural baits in the Atlantic Ocean north of 28\u00b0 N. latitude (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.188(a)(2) as of January 1, 2021). \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(a) Non-stainless-steel circle hooks north of 28\u00b0 N. latitude. Non-stainless-steel circle hooks are required to be used on hook and line gear when fishing with natural baits in the Atlantic Ocean north of 28\u00b0 N. latitude (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.188(a)(2) as of January 1, 2021). \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Non-stainless-steel hooks south of the 28\u00b0 N. latitude. Non-stainless-steel hooks are required to be used on hook and line gear when fishing with natural baits in the Atlantic Ocean south of the 28\u00b0 N. latitude (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.188(a)(3) as of January 1, 2021).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(b) Non-stainless-steel hooks south of the 28\u00b0 N. latitude. Non-stainless-steel hooks are required to be used on hook and line gear when fishing with natural baits in the Atlantic Ocean south of the 28\u00b0 N. latitude (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.188(a)(3) as of January 1, 2021).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Allowed and Prohibited Gear and Method of Harvest for Goliath Grouper \u2013",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(7) Allowed and Prohibited Gear and Method of Harvest for Goliath Grouper \u2013",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Allowed Gear for Goliath Grouper. A person may harvest or attempt to harvest a goliath grouper from Florida Waters only by or with the use of hook and line gear.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(a) Allowed Gear for Goliath Grouper. A person may harvest or attempt to harvest a goliath grouper from Florida Waters only by or with the use of hook and line gear.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Required gear for goliath grouper. For a person onboard a vessel in or on Florida Waters harvesting goliath grouper, the vessel must possess onboard and such person must use the gear specified in subparagraphs 1. \u2013 3.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(b) Required gear for goliath grouper. For a person onboard a vessel in or on Florida Waters harvesting goliath grouper, the vessel must possess onboard and such person must use the gear specified in subparagraphs 1. \u2013 3.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Non-stainless steel circle hooks. Non-stainless steel circle hooks are required to be used on hook and line gear when fishing with natural baits. \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "1. Non-stainless steel circle hooks. Non-stainless steel circle hooks are required to be used on hook and line gear when fishing with natural baits. \u201cCircle hook\u201d means a fishing hook designed and manufactured so that the point is not offset and is turned perpendicularly back to the shank to form a general circular or oval shape.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Dehooking devices. At least one dehooking device is required and must be used to remove hooks embedded in goliath grouper with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes used for goliath grouper.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "2. Dehooking devices. At least one dehooking device is required and must be used to remove hooks embedded in goliath grouper with minimum damage. The dehooking device must be constructed to allow the hook to be secured and the barb shielded without re-engaging during the removal process. The dehooking device must be blunt, and all edges rounded. The device must be of a size appropriate to secure the range of hook sizes used for goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Descending device or venting tool.",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "3. Descending device or venting tool.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Prohibited Gear and Methods of Harvest for Goliath Grouper. A person may not harvest or attempt to harvest a goliath grouper with gear or methods that are not expressly permitted in paragraph (7)(a).",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(c) Prohibited Gear and Methods of Harvest for Goliath Grouper. A person may not harvest or attempt to harvest a goliath grouper with gear or methods that are not expressly permitted in paragraph (7)(a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 12-11-86, Amended 2-1-90, 3-1-94, 10-4-95, 7-15-96, 1-1-98, 12-31-98, 6-1-99, Formerly 46-14.005, Amended 1-1-03, 3-1-05, 7-17-05, 7-1-07, 3-12-08, 4-1-08, 1-19-10, 6-10-13, 1-24-14, 3-15-17, 5-30-17, 1-1-21, 7-1-22, 4-1-23.*",
+    "section": "68B-14.005 Regulation and Prohibition of Certain Harvesting Gear: Allowable Gear, Incidental Bycatch, Violation.",
+    "context": "(c) Prohibited Gear and Methods of Harvest for Goliath Grouper. A person may not harvest or attempt to harvest a goliath grouper with gear or methods that are not expressly permitted in paragraph (7)(a).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Open Areas \u2013 The areas open to the recreational harvest of goliath grouper include all Florida Waters of Nassau through St. Lucie counties, all Florida Waters of the Gulf of America in Monroe County, and all Florida Waters of Collier through Escambia counties. excluding all waters of the St. Lucie River and its tributaries and excluding all waters within Dry Tortugas National Park.",
+    "section": "68B-14.008 Open and Closed Areas for Recreational Harvest of Goliath Grouper.",
+    "context": "(1) Open Areas \u2013 The areas open to the recreational harvest of goliath grouper include all Florida Waters of Nassau through St. Lucie counties, all Florida Waters of the Gulf of America in Monroe County, and all Florida Waters of Collier through Escambia counties. excluding all waters of the St. Lucie River and its tributaries and excluding all waters within Dry Tortugas National Park.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Closed Areas \u2013 All Florida Waters of Martin through Miami-Dade counties, all Florida Waters of the Atlantic Ocean in Monroe County, all Florida Waters within Dry Tortugas National Park, and all Florida Waters of the St. Lucie River and its tributaries are closed to the recreational harvest of goliath grouper.",
+    "section": "68B-14.008 Open and Closed Areas for Recreational Harvest of Goliath Grouper.",
+    "context": "(2) Closed Areas \u2013 All Florida Waters of Martin through Miami-Dade counties, all Florida Waters of the Atlantic Ocean in Monroe County, all Florida Waters within Dry Tortugas National Park, and all Florida Waters of the St. Lucie River and its tributaries are closed to the recreational harvest of goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "No person shall harvest or land a goliath grouper from Florida Waters that are closed to the harvest of goliath grouper.",
+    "section": "68B-14.008 Open and Closed Areas for Recreational Harvest of Goliath Grouper.",
+    "context": "(a) No person shall harvest or land a goliath grouper from Florida Waters that are closed to the harvest of goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "No person shall possess a goliath grouper in or on Florida Waters that are closed to the harvest of goliath grouper.",
+    "section": "68B-14.008 Open and Closed Areas for Recreational Harvest of Goliath Grouper.",
+    "context": "(b) No person shall possess a goliath grouper in or on Florida Waters that are closed to the harvest of goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 7-1-22.*",
+    "section": "68B-14.008 Open and Closed Areas for Recreational Harvest of Goliath Grouper.",
+    "context": "(b) No person shall possess a goliath grouper in or on Florida Waters that are closed to the harvest of goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "No person shall harvest or land a goliath grouper from Florida Waters or possess a goliath grouper unless:",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(1) No person shall harvest or land a goliath grouper from Florida Waters or possess a goliath grouper unless:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Such person has been issued a recreational goliath grouper harvest permit pursuant to subsection (2);",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(a) Such person has been issued a recreational goliath grouper harvest permit pursuant to subsection (2);",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Such person has been issued a goliath grouper tag pursuant to subsection (3) and a valid goliath grouper tag is securely attached around the lower jawbone of the goliath grouper immediately upon harvest; and,",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(b) Such person has been issued a goliath grouper tag pursuant to subsection (3) and a valid goliath grouper tag is securely attached around the lower jawbone of the goliath grouper immediately upon harvest; and,",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Such harvest or possession is consistent with other applicable provisions of Chapter 68B-14, F.A.C.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(c) Such harvest or possession is consistent with other applicable provisions of Chapter 68B-14, F.A.C.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Recreational Goliath Grouper Harvest Permits \u2013",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(2) Recreational Goliath Grouper Harvest Permits \u2013",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Recreational goliath grouper harvest permits may be applied for through the Commission\u2019s online licensing system during a 15 consecutive day period between October 1 and November 30 each year to be set by posting on the agency\u2019s website.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(a) Recreational goliath grouper harvest permits may be applied for through the Commission\u2019s online licensing system during a 15 consecutive day period between October 1 and November 30 each year to be set by posting on the agency\u2019s website.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "An applicant may only submit one application for a recreational goliath grouper harvest permit during any single application period; however an applicant may elect to apply for one or more permit category, defined as follows:",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "1. An applicant may only submit one application for a recreational goliath grouper harvest permit during any single application period; however an applicant may elect to apply for one or more permit category, defined as follows:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A \u201cCategory I\u201d recreational goliath grouper permit is valid within all Florida Waters open to the harvest of goliath grouper as provided by subsection 68B-14.008(1), F.A.C.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "a. A \u201cCategory I\u201d recreational goliath grouper permit is valid within all Florida Waters open to the harvest of goliath grouper as provided by subsection 68B-14.008(1), F.A.C.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A \u201cCategory II\u201d recreational goliath grouper permit is valid within all Florida Waters open to the harvest of goliath grouper as provided by subsection 68B-14.008(1), F.A.C., excluding all waters of Everglades National Park. A person issued a Category II recreational goliath grouper harvest permit may not harvest or land a goliath grouper from Everglades National Park or possess a goliath grouper within Everglades National Park.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "b. A \u201cCategory II\u201d recreational goliath grouper permit is valid within all Florida Waters open to the harvest of goliath grouper as provided by subsection 68B-14.008(1), F.A.C., excluding all waters of Everglades National Park. A person issued a Category II recreational goliath grouper harvest permit may not harvest or land a goliath grouper from Everglades National Park or possess a goliath grouper within Everglades National Park.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Upon application, each applicant must pay a $10 non-refundable application fee and must agree to pay a permit fee, as established in sub-subparagraphs a. and b. below, for the issuance of a recreational goliath grouper perrmit should the applicant be awarded a permit. No person is exempt from paying the special use application or permit fees.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "2. Upon application, each applicant must pay a $10 non-refundable application fee and must agree to pay a permit fee, as established in sub-subparagraphs a. and b. below, for the issuance of a recreational goliath grouper perrmit should the applicant be awarded a permit. No person is exempt from paying the special use application or permit fees.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The annual recreational goliath grouper permit fee for a resident, as defined in Section 379.101(30)(b), F.S., is $150.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "a. The annual recreational goliath grouper permit fee for a resident, as defined in Section 379.101(30)(b), F.S., is $150.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The annual recreational goliath grouper permit fee for a nonresident is $500.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "b. The annual recreational goliath grouper permit fee for a nonresident is $500.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Applicants for a recreational goliath grouper harvest permit shall:",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(b) Applicants for a recreational goliath grouper harvest permit shall:",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Not have received a disposition other than acquittal or dismissal for a violation of any provision of Chapter 369, 379, or 828, F.S., or of a rule of the Commission or of other similar laws or rules in this or any other jurisdiction that relate to hunting or fishing, within a period of five (5) years preceding the date of application.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "1. Not have received a disposition other than acquittal or dismissal for a violation of any provision of Chapter 369, 379, or 828, F.S., or of a rule of the Commission or of other similar laws or rules in this or any other jurisdiction that relate to hunting or fishing, within a period of five (5) years preceding the date of application.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Not have previously been issued a recreational goliath grouper harvest permit for the current application year.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "2. Not have previously been issued a recreational goliath grouper harvest permit for the current application year.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Have timely submited required harvest reporting for any recreational goliath grouper harvest permits issued to the applicant prior to the current application year.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "3. Have timely submited required harvest reporting for any recreational goliath grouper harvest permits issued to the applicant prior to the current application year.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "One goliath grouper tag will be issued with each recreational goliath grouper harvest permit.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(c) One goliath grouper tag will be issued with each recreational goliath grouper harvest permit.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A person shall not be issued more than one recreational goliath grouper harvest permit for any single harvest period. A recreational goliath grouper harvest permit shall be valid only for the permit category and the harvest period indicated thereon. For the purpose of this rule, \u201charvest period\u201d means the open harvest season established in paragraph 68B-14.0039(3)(a), F.A.C.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(d) A person shall not be issued more than one recreational goliath grouper harvest permit for any single harvest period. A recreational goliath grouper harvest permit shall be valid only for the permit category and the harvest period indicated thereon. For the purpose of this rule, \u201charvest period\u201d means the open harvest season established in paragraph 68B-14.0039(3)(a), F.A.C.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Recreational goliath grouper harvest permits are not transferable.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(f) Recreational goliath grouper harvest permits are not transferable.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The Commission may not issue more than a total of 200 recreational goliath grouper harvest permits for any single harvest period. No more than 50 such permits shall be Category I recreational goliath grouper harvest permits.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(g) The Commission may not issue more than a total of 200 recreational goliath grouper harvest permits for any single harvest period. No more than 50 such permits shall be Category I recreational goliath grouper harvest permits.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Goliath Grouper Tags \u2013",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(3) Goliath Grouper Tags \u2013",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "One goliath grouper tag will be issued with each recreational goliath grouper harvest permit issued pursuant to subsection (2).",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(a) One goliath grouper tag will be issued with each recreational goliath grouper harvest permit issued pursuant to subsection (2).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Except as provided in paragraph (e), a person may not be issued more than one goliath grouper tag for any single harvest period. A person may not use a goliath grouper tag more than once.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(b) Except as provided in paragraph (e), a person may not be issued more than one goliath grouper tag for any single harvest period. A person may not use a goliath grouper tag more than once.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Validity of Goliath Grouper Tags \u2013",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(c) Validity of Goliath Grouper Tags \u2013",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A goliath grouper tag is only valid for the harvest, possession, and landing of one goliath grouper.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "1. A goliath grouper tag is only valid for the harvest, possession, and landing of one goliath grouper.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A goliath grouper tag is only valid for the recreational goliath grouper harvest permit category and the harvest period indicated thereon.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "2. A goliath grouper tag is only valid for the recreational goliath grouper harvest permit category and the harvest period indicated thereon.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A goliath grouper tag is not transferable. The sale, purchase, transfer, or exchange of a goliath grouper tag to any person other than the original recreational goliath grouper harvest permit holder is prohibited.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "3. A goliath grouper tag is not transferable. The sale, purchase, transfer, or exchange of a goliath grouper tag to any person other than the original recreational goliath grouper harvest permit holder is prohibited.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Except as provided in paragraph (e), the Commission may not issue more than a total of 200 goliath grouper tags for any single harvest period. No more than 50 such goliath grouper tags shall be issued for Category I recreational goliath grouper harvest permits.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(d) Except as provided in paragraph (e), the Commission may not issue more than a total of 200 goliath grouper tags for any single harvest period. No more than 50 such goliath grouper tags shall be issued for Category I recreational goliath grouper harvest permits.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Replacement Goliath Grouper Tags. A person who has been awarded and issued a valid recreational goliath grouper harvest permit may apply to replace a lost or damaged goliath grouper tag.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(e) Replacement Goliath Grouper Tags. A person who has been awarded and issued a valid recreational goliath grouper harvest permit may apply to replace a lost or damaged goliath grouper tag.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "To apply for a replacement goliath grouper tag, an applicant must submit a signed and notarized affidavit attesting that the applicant\u2019s goliath grouper tag was lost or damaged. Such affidavit must include the applicant\u2019s full name, FWC recreational license customer ID number (CID), mailing address, an explanation of the circumstances that led to the applicant\u2019s goliath grouper tag becoming lost or damaged, and a statement certifying that the applicant has not harvested a goliath grouper during the applicable harvest period. Affidavits for replacement goliath grouper tags must be submitted to Florida Fish and Wildlife Conservation Commission, Division of Marine Fisheries Management, 620 S. Meridian Street, Tallahassee, Florida 32399-1600.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "1. To apply for a replacement goliath grouper tag, an applicant must submit a signed and notarized affidavit attesting that the applicant\u2019s goliath grouper tag was lost or damaged. Such affidavit must include the applicant\u2019s full name, FWC recreational license customer ID number (CID), mailing address, an explanation of the circumstances that led to the applicant\u2019s goliath grouper tag becoming lost or damaged, and a statement certifying that the applicant has not harvested a goliath grouper during the applicable harvest period. Affidavits for replacement goliath grouper tags must be submitted to Florida Fish and Wildlife Conservation Commission, Division of Marine Fisheries Management, 620 S. Meridian Street, Tallahassee, Florida 32399-1600.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A replacement goliath grouper tag will only be valid for the harvest period and recreational goliath grouper permit category awarded to the applicant. A replacement goliath grouper tag will not be issued to an applicant that has not been issued a valid recreational goliath grouper harvest permit for the applicable harvest period.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "2. A replacement goliath grouper tag will only be valid for the harvest period and recreational goliath grouper permit category awarded to the applicant. A replacement goliath grouper tag will not be issued to an applicant that has not been issued a valid recreational goliath grouper harvest permit for the applicable harvest period.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A person may not be issued more than one replacement goliath grouper tag for any single harvest period.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "3. A person may not be issued more than one replacement goliath grouper tag for any single harvest period.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Upon issuance of a replacement goliath grouper tag, any previous goliath grouper tag issued to the applicant for the specified harvest period shall be invalid.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "4. Upon issuance of a replacement goliath grouper tag, any previous goliath grouper tag issued to the applicant for the specified harvest period shall be invalid.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "The issuance of a replacement goliath grouper tag shall not be construed to authorize harvest or possession of goliath grouper in excess of the bag limit established in paragraph 68B-14.0036(2)(h), F.A.C.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "5. The issuance of a replacement goliath grouper tag shall not be construed to authorize harvest or possession of goliath grouper in excess of the bag limit established in paragraph 68B-14.0036(2)(h), F.A.C.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Exceptions to Tag Requirement \u2013 The prohibition of possession of an untagged goliath grouper in paragraph (1)(b) does not apply to a taxidermist who removes the goliath grouper tag during the process of mounting a legally harvested goliath grouper. The taxidermist shall ensure that the removed tag remains with the goliath grouper during any subsequent storage or shipment.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(f) Exceptions to Tag Requirement \u2013 The prohibition of possession of an untagged goliath grouper in paragraph (1)(b) does not apply to a taxidermist who removes the goliath grouper tag during the process of mounting a legally harvested goliath grouper. The taxidermist shall ensure that the removed tag remains with the goliath grouper during any subsequent storage or shipment.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A person who harvests a goliath grouper under a recreational goliath grouper permit issued pursuant to subsection (2) must report such harvest and harvest data within 24 hours after harvest to the Commission\u2019s online harvest reporting system, available at: https://GoOutdoorsFlorida.com and through the Fish|Hunt Florida app on Apple and Android devices.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(a) A person who harvests a goliath grouper under a recreational goliath grouper permit issued pursuant to subsection (2) must report such harvest and harvest data within 24 hours after harvest to the Commission\u2019s online harvest reporting system, available at: https://GoOutdoorsFlorida.com and through the Fish|Hunt Florida app on Apple and Android devices.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "A person who has been issued a recreational goliath grouper harvest permit and does not harvest a goliath grouper must report that no harvest occurred to the Commission\u2019s harvest reporting system within 24 hours after the assigned harvest period closes.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(b) A person who has been issued a recreational goliath grouper harvest permit and does not harvest a goliath grouper must report that no harvest occurred to the Commission\u2019s harvest reporting system within 24 hours after the assigned harvest period closes.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "In addition to the information required in paragraph (a), a person who harvests a goliath grouper under a recreational goliath grouper harvest permit must provide a biological sample of such goliath grouper if required by the terms of the permit.",
+    "section": "68B-14.0091 Recreational Goliath Grouper Harvest Permits; Goliath Grouper Tag Specifications; Harvest Reporting Requirements.",
+    "context": "(c) In addition to the information required in paragraph (a), a person who harvests a goliath grouper under a recreational goliath grouper harvest permit must provide a biological sample of such goliath grouper if required by the terms of the permit.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Gag grouper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Gag grouper 24 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "2 per day",
+    "details": "Except as provided elsewhere in this rule, in all state waters of the Gulf of America, except in all waters of Monroe County, within the aggregate bag and possession limit established in paragraph (a), no more than 2 fish may be gag grouper. No recreational harvester may harvest in or from state waters of the Gulf of America, nor possess while in or on the waters of the Gulf of America, except in all waters of Monroe County, more than 2 gag grouper.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf (incl. Monroe)",
+    "value": "September 1 through November 10",
+    "details": "In all state waters of the Gulf of America, except in all waters of Monroe County, the season for the recreational harvest and possession of gag grouper shall be September 1 through November 10 each year. Except for persons harvesting gag grouper for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., from November 11 through August 31, no person shall harvest in or from state waters of the Gulf of America, except in all waters of Monroe County, nor possess while in or on state waters of the Gulf of America, except in all waters of Monroe County, any gag grouper.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": [
+   {
+    "text": "Gag grouper.",
+    "section": "68B-14.009 Reporting Requirement.",
+    "context": "2. Gag grouper.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Nassau grouper",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Nassau grouper. No person shall harvest in or from state waters, nor possess while in or on the waters of the state, or land, any Nassau grouper. The purchase, sale, or exchange of any Nassau grouper is prohibited.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(g) Nassau grouper. No person shall harvest in or from state waters, nor possess while in or on the waters of the state, or land, any Nassau grouper. The purchase, sale, or exchange of any Nassau grouper is prohibited.",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ },
+ {
+  "name": "Tilefish",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": [
+   {
+    "text": "Tilefish.",
+    "section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "context": "(7) Tilefish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Tilefish.",
+    "section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "context": "(5) Tilefish.",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Groupers and tilefishes may only be sold to dealer in possession of IFQ Endorsement consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(i) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "3. Groupers and tilefishes may only be sold to dealer in possession of IFQ Endorsement consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(3)(i) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Offloading of IFQ groupers and tilefishes must only occur between 6 a.m. and 6 p.m., local time consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(ii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "10. Offloading of IFQ groupers and tilefishes must only occur between 6 a.m. and 6 p.m., local time consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(ii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Transfer of IFQ groupers and tilefishes dockside or at sea from one vessel to another is prohibited consistent with Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iii) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "11. Transfer of IFQ groupers and tilefishes dockside or at sea from one vessel to another is prohibited consistent with Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iii) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Transaction approval codes required for transport of IFQ groupers and tilefishes from landing site to dealer consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iv) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "12. Transaction approval codes required for transport of IFQ groupers and tilefishes from landing site to dealer consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iv) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Acceptance by dealer of IFQ groupers and tilefishes without transaction code after transport is prohibited consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iv) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "13. Acceptance by dealer of IFQ groupers and tilefishes without transaction code after transport is prohibited consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(iv) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "Landing of IFQ groupers and tilefishes only at approved landing locations consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(v) (as of January 1, 2019).",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "14. Landing of IFQ groupers and tilefishes only at approved landing locations consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(v) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   },
+   {
+    "text": "*Rulemaking Authority Art. IV, Sec. 9, Fla. Const. Law Implemented Art. IV, Sec. 9, Fla. Const. History\u2013New 1-1-19.*",
+    "section": "68B-14.0046 Commercial Individual Fishing Quotas (IFQs)",
+    "context": "14. Landing of IFQ groupers and tilefishes only at approved landing locations consistent with the Federal Standard established in 50 C.F.R. \u00a7622.22(b)(5)(v) (as of January 1, 2019).",
+    "reason": "Species found but no value extracted"
+   }
+  ]
+ }
+]

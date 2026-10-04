@@ -1,0 +1,965 @@
+[
+ {
+  "name": "Grouper",
+  "scientific_name": "Centropristis ocyurus",
+  "regulations": [
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic (incl. Monroe)",
+    "value": "4 per day",
+    "details": "Aggregate bag limit. Except as provided elsewhere in this rule, no recreational harvester shall harvest within or without Florida waters, nor possess within or without Florida waters, more than a total of 4 grouper per day in the Gulf of America excluding waters of Monroe County in any combination of species, or more than a total of 3 grouper per day in the Atlantic Ocean and all waters of Monroe County, in any combination of species.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Snapper",
+  "scientific_name": "Apsilus dentatus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "(c)1. Gray (mangrove) snapper harvested recreationally 10 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray (mangrove) snapper harvested commercially 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray (mangrove) snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "10 per day",
+    "details": "Aggregate bag limit. Except as provided elsewhere in this rule, no recreational harvester shall harvest within or without Florida waters, nor possess within or without Florida waters, more than a total of 10 snapper per day, in any combination of species.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Dog snapper",
+  "scientific_name": "Lutjanus jocu",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Dog snapper 12 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Dog snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Mahogany snapper",
+  "scientific_name": "Lutjanus mahogoni",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Mahogany snapper 12 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Mahogany snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Schoolmaster",
+  "scientific_name": "Lutjanus apodus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Schoolmaster 10 inches within or without Florida waters.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Schoolmaster snapper 10 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Wenchman",
+  "scientific_name": "Pristipomoides aquilonaris",
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Red snapper",
+  "scientific_name": "Lutjanus campechanus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "Red snapper harvested from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "16 inches",
+    "details": "(h)1. Red snapper harvested recreationally from the Gulf of America 16 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "13 inches",
+    "details": "Red snapper harvested commercially from the Gulf of America 13 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "13 inches",
+    "details": "Red snapper 13 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "2 per day",
+    "details": "Red snapper. Except as provided elsewhere in this chapter, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 2 red snapper per day, nor shall a recreational harvester harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, more than 2 red snapper per day. On any vessel licensed to carry customers wherein a fee is paid, either directly or indirectly, for the purpose of taking or attempting to take marine fish in the Gulf of America, the applicable bag and possession limit specified in this rule shall not extend to the operator of such vessel or any person employed as a crewman of such vessel. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a), only if harvested in or from state waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "Open",
+    "details": "Red Snapper Open Seasons. Pursuant to Section 120.81(5), F.S., the Commission shall give notice of red snapper open seasons for all waters of the Gulf of America: electronically at: www.myfwc.com/fishing/saltwater/recreational/snappers/.",
+    "source_section": "68B-14.0038 Recreational Snapper Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "Closed",
+    "details": "Red Snapper Closed Seasons. Except as provided elsewhere in this chapter, no recreational harvester shall harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, any red snapper outside of the open season established by the procedure in subsection (1).",
+    "source_section": "68B-14.0038 Recreational Snapper Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Amberjack",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Almaco jack",
+  "scientific_name": "Seriola rivoliana",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "Almaco jack harvested commercially from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Banded rudderfish",
+  "scientific_name": "Seriola zonata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Banded rudderfish no less than 14 inches, no greater than 22 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "5 per day",
+    "details": "Banded rudderfish and lesser amberjack. No person shall harvest from state waters, more than an aggregate bag limit of 5 banded rudderfish and lesser amberjack per day either individually or in combination, nor possess more than 5 such fish while in, on, or above the waters of the state or on any dock, pier, bridge, beach or any fishing site adjacent to such waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Greater amberjack",
+  "scientific_name": "Seriola dumerili",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "28 inches",
+    "details": "(c)1. Greater amberjack harvested recreationally from the Atlantic Ocean 28 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "34 inches",
+    "details": "Greater amberjack harvested recreationally from the Gulf of America 34 inches consistent with the Federal Standards established in 50 C.F.R. \u00a7622.37(c)(4) as of January 4, 2016.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "36 inches",
+    "details": "Greater amberjack harvested from the Gulf of America commercially 36 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "34 inches",
+    "details": "Greater amberjack harvested commercially from the Atlantic Ocean 34 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "34 inches",
+    "details": "Greater amberjack 34 inches fork length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "1 per day",
+    "details": "Greater amberjack. No person shall harvest from state waters, more than 1 greater amberjack per day, nor possess more than 1 such fish while in, on, or above the waters of the state or on any dock, pier, bridge, beach, or any fishing site adjacent to such waters.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf",
+    "value": "January 1 through August 31",
+    "details": "In all state waters of the Gulf of America the recreational harvest and possession of greater amberjack shall be prohibited January 1 through August 31 and from November 1 through December 31, each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.34(c) as of August 1, 2024).",
+    "source_section": "68B-14.004 Recreational Amberjack Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Lesser amberjack",
+  "scientific_name": "Seriola fasciata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Lesser amberjack no less than 14 inches, no greater than 22 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Black grouper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Black grouper 24 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Black grouper 24 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "1 per day",
+    "details": "Except as provided elsewhere in this rule, in all state waters of the Atlantic Ocean and all state waters of Monroe County, within the aggregate bag and possession limit established in paragraph (a), no more than 1 fish may be a gag or a black grouper. No recreational harvester may harvest in or from state waters of the Atlantic Ocean or in or from state waters of Monroe County, nor possess while in or on the waters of the Atlantic Ocean or in or on state waters of Monroe County, more than 1 such fish.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Black sea bass",
+  "scientific_name": "Centropristis striata",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "10 inches",
+    "details": "(2)(a) Black sea bass harvested in the Gulf of America 10 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "13 inches",
+    "details": "Black sea bass harvested recreationally in the Atlantic Ocean 13 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "11 inches",
+    "details": "Black sea bass harvested commercially in the Atlantic Ocean 11 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Black sea bass 10 inches total length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic",
+    "value": "7 per day",
+    "details": "Black sea bass. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 7 black sea bass per day (consistent with the Federal Standards established in 50 C.F.R. \u00a7622.187(b)(7) as of August 12, 2016).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Gag",
+  "scientific_name": "Mycteroperca microlepis",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Gag 24 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Red grouper",
+  "scientific_name": "Epinephelus morio",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "20 inches",
+    "details": "(d)1. Red grouper harvested recreationally statewide and commercially from the Atlantic Ocean 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "18 inches",
+    "details": "Red grouper harvested commercially from the Gulf of America 18 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Red grouper 18 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "2 per day",
+    "details": "Red grouper. Except as provided elsewhere in this rule, in all state waters of the Gulf of America, except in all waters of Monroe County, within the the aggregate bag and possession limit established in paragraph (2)(a), no more than 2 fish may be red grouper (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(2) as of May 7, 2015). No recreational harvester may harvest in or from state waters of the Gulf of America, nor possess while in or on the waters of the Gulf of America, except in all waters of Monroe County, more than 2 red grouper.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Scamp",
+  "scientific_name": "Mycteroperca phenax",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic (incl. Monroe)",
+    "value": "20 inches",
+    "details": "(e)1. Scamp harvested from the Atlantic Ocean and all waters of Monroe County 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "16 inches",
+    "details": "Scamp harvested from the Gulf of America except from all waters of Monroe County 16 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "16 inches",
+    "details": "Scamp 16 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Snowy grouper",
+  "scientific_name": "Epinephelus niveatus",
+  "regulations": [
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "May 1 through June 30",
+    "details": "Snowy Grouper Open Season. In all state waters of the Atlantic Ocean, including all waters of Monroe County, the open season for the recreational harvest and possession of snowy grouper shall be May 1 through June 30 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(8) as of January 2, 2024).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "January 1 through April 30",
+    "details": "Snowy Grouper Closed Season. Except for persons harvesting snowy grouper for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., in all state waters of the Atlantic Ocean, including all waters of Monroe County, the recreational harvest and possession of snowy grouper shall be prohibited from January 1 through April 30 and July 1 through December 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(8) as of January 2, 2024).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Speckled hind",
+  "scientific_name": "Epinephelus drummondhayi",
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Warsaw grouper",
+  "scientific_name": "Epinephelus nigritus",
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Yellowfin grouper",
+  "scientific_name": "Mycteroperca venenosa",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowfin grouper 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowfin grouper 20 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Yellowmouth grouper",
+  "scientific_name": "Mycteroperca interstitialis",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "20 inches",
+    "details": "Yellowmouth grouper 20 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "January 1 through April 30",
+    "details": "In all state waters of the Atlantic Ocean, including all waters of Monroe County, the closed season for the recreational harvest and possession of gag grouper, black grouper, red grouper, yellowfin grouper, yellowmouth grouper, rock hind, red hind, scamp, coney, and graysby shall be from January 1 through April 30 each year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Cubera snapper",
+  "scientific_name": "Lutjanus cyanopterus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Cubera snapper 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Cubera snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "2 per day",
+    "details": "No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 2 cubera snapper 30 inches in total length or larger per day, and no more than 2 such cubera snapper shall be possessed aboard any vessel in or on state waters at any time. Such larger cubera snapper shall not be included in the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Lane snapper",
+  "scientific_name": "Lutjanus synagris",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "8 inches",
+    "details": "Lane snapper 8 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "8 inches",
+    "details": "Lane snapper 8 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Mutton snapper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Mutton snapper 18 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "18 inches",
+    "details": "Mutton snapper 18 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Statewide",
+    "value": "5 per day",
+    "details": "Mutton snapper. No recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 mutton snapper per day. Such bag and possession limit shall be counted for purposes of the aggregate snapper bag and possession limit prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "July 1 through March 31",
+    "details": "Mutton snapper. From July 1 through March 31 of each year, no person harvesting for commercial purposes in Atlantic state waters shall possess more than 500 pounds of mutton snapper per day or per trip, whichever is more restrictive. From April 1 through June 30 of each year, no person harvesting for commercial purposes in Atlantic state waters shall possess more than 5 mutton snapper per day or 5 mutton snapper per trip, whichever is more restrictive.",
+    "source_section": "68B-14.0045** **Commercial Harvest Requirements; Licenses, Season Closures, Bag and Trip Limits.",
+    "harvest_type": "Commercial"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Silk snapper",
+  "scientific_name": "Lutjanus vivanus",
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Vermilion snapper",
+  "scientific_name": "Rhomboplites aurorubens",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "10 inches",
+    "details": "Vermilion snapper harvested in the Gulf of America 10 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "12 inches",
+    "details": "Vermilion snapper harvested from the Atlantic Ocean 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "10 inches",
+    "details": "Vermilion snapper 10 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "5 per day",
+    "details": "Vermilion snapper. Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean, nor possess while in or on state waters of the Atlantic Ocean, more than 5 vermilion snapper per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(5) as of January 16, 2013). No recreational harvester shall harvest in or from state waters of the Gulf of America, nor possess while in or on state waters of the Gulf of America, more than 10 vermilion snapper per day. Such bag and possession shall not be counted for purposes of the aggregate snapper bag and possession limits prescribed in paragraph (a).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Yellowtail snapper",
+  "scientific_name": "Ocyrus chrysurus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Yellowtail snapper 12 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Yellowtail snapper 12 inches.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Gray triggerfish",
+  "scientific_name": "Balistes capriscus",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "12 inches",
+    "details": "Except as provided in Rule 68B-7.003, F.A.C., for harvest from Biscayne National Park, Gray triggerfish harvested in the Atlantic Ocean 12 inches fork length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "14 inches",
+    "details": "(b)1. Gray triggerfish harvested commercially in the Gulf of America 14 inches fork length (consistent with Federal Standard established in 50 C.F.R. \u00a7622.37(c)(1)(i) as of January 16, 2018).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Commercial"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "15 inches",
+    "details": "Gray triggerfish harvested recreationally in the Gulf of America 15 inches fork length (consistent with Federal Standard established in 50 C.F.R. \u00a7622.37(c)(1)(ii) as of January 16, 2018).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "12 inches",
+    "details": "Gray triggerfish. 12 inches fork length.",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Atlantic",
+    "value": "10 per day",
+    "details": "Except as provided elsewhere in this rule, no recreational harvester shall harvest in or from state waters of the Atlantic Ocean nor possess in or on the state waters of the Atlantic Ocean more than 10 gray triggerfish at any time.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Hogfish",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf & Atlantic",
+    "value": "16 inches",
+    "details": "(5)(a) Hogfish harvested from all waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America 16 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.185(c)(3)(ii) as of August 24, 2017).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Gulf",
+    "value": "14 inches",
+    "details": "Hogfish harvested north of 25\u00b009' North Latitude in the Gulf of America 14 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.37(c)(2) as of August 24, 2017).",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "14 inches",
+    "details": "Hogfish 14 inches fork length (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.37(c)(2) as of August 24, 2017).",
+    "source_section": "68B-14.00355 Size Limits for Importation and Sale.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf & Atlantic",
+    "value": "1 per day",
+    "details": "In the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 1 hogfish per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.187(b)(3)(ii) as of August 24, 2017).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf",
+    "value": "5 per day",
+    "details": "In the Gulf of America north of 25\u00b009' North Latitude, no recreational harvester shall harvest in or from state waters, nor possess while in or on state waters, more than 5 hogfish per day (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.38(b)(7) as of August 24, 2017).",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf & Atlantic",
+    "value": "May 1 through October 31",
+    "details": "Hogfish Open Seasons. In all state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, the season for the recreational harvest and possession of hogfish shall be May 1 through October 31 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(4) as of August 24, 2017).",
+    "source_section": "68B-14.0042 Recreational Hogfish Season.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf & Atlantic",
+    "value": "January 1 through April 30",
+    "details": "Hogfish Closed Seasons. No recreational harvester shall harvest in or from state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, nor possess in or on state waters of the Atlantic Ocean and south of 25\u00b009' North Latitude in the Gulf of America, any hogfish from January 1 through April 30 and November 1 through December 31 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(4) as of August 24, 2017).",
+    "source_section": "68B-14.0042 Recreational Hogfish Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Red porgy",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Atlantic",
+    "value": "14 inches",
+    "details": "Red porgy harvested in waters of the Atlantic Ocean 14 inches total length.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "May 1 through June 30",
+    "details": "Red Porgy Open Season. In all state waters of the Atlantic Ocean, the open season for the recreational harvest and possession of red porgy shall be May 1 through June 30 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(9) as of January 19, 2023).",
+    "source_section": "68B-14.0043 Recreational Red Porgy Season.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic",
+    "value": "January 1 through April 30",
+    "details": "Red Porgy Closed Season. Except for persons harvesting red porgy for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., in all state waters of the Atlantic, the recreational harvest and possession of red porgy shall be prohibited from January 1 through April 30 and July 1 through December 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(9) as of January 19, 2023).",
+    "source_section": "68B-14.0043 Recreational Red Porgy Season.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Golden tilefish",
+  "scientific_name": "Lopholatilus chamaeleonticeps",
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Blueline tilefish",
+  "scientific_name": "Caulolatilus microps",
+  "regulations": [
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "May 1 through August 31",
+    "details": "Blueline Tilefish Open Seasons. In all state waters of the Atlantic Ocean and all waters of Monroe County, the open season for the recreational harvest and possession of blueline tilefish shall be May 1 through August 31 each year (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(7) as of June 15, 2020).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Atlantic (incl. Monroe)",
+    "value": "September 1 through April 30",
+    "details": "Blueline Tilefish Closed Seasons. No recreational harvester shall harvest in or from all state waters of the Atlantic Ocean and all waters of Monroe County, nor possess in or on all state waters of the Atlantic Ocean and all state waters of Monroe County, any blueline tilefish from September 1 through April 30 (consistent with the Federal Standard established in 50 C.F.R. \u00a7622.183(b)(7) as of June 15, 2020).",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Goliath grouper",
+  "scientific_name": "Epinephelus itajara",
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Goliath grouper no less than 24 inches, no greater than 36 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Statewide",
+    "value": "March 1 through May 31",
+    "details": "Goliath Grouper Open Season. In all areas open to harvest of goliath grouper as provided in Rule 68B-14.008, F.A.C., the open season for the recreational harvest of goliath grouper shall be March 1 through May 31 each year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Statewide",
+    "value": "Closed",
+    "details": "Goliath Grouper Closed Season. No person shall harvest or land from Florida Waters a goliath grouper from June 1 through the last day of February of the following year. Except as provided in Rule 68B-14.0091, F.A.C., no person shall possess a goliath grouper from June 1 through the last day of February of the following year.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Gag grouper",
+  "scientific_name": null,
+  "regulations": [
+   {
+    "rule_type": "Size Limit",
+    "region": "Statewide",
+    "value": "24 inches",
+    "details": "Gag grouper 24 inches.",
+    "source_section": "68B-14.0035 Size Limits: Amberjacks, Black Sea Bass, Gray Triggerfish, Grouper, Hogfish, Red Porgy, Snapper.",
+    "harvest_type": "All"
+   },
+   {
+    "rule_type": "Bag Limit",
+    "region": "Gulf (incl. Monroe)",
+    "value": "2 per day",
+    "details": "Except as provided elsewhere in this rule, in all state waters of the Gulf of America, except in all waters of Monroe County, within the aggregate bag and possession limit established in paragraph (a), no more than 2 fish may be gag grouper. No recreational harvester may harvest in or from state waters of the Gulf of America, nor possess while in or on the waters of the Gulf of America, except in all waters of Monroe County, more than 2 gag grouper.",
+    "source_section": "68B-14.0036** **Recreational Bag Limits: Snapper, Grouper, Hogfish, Black Sea Bass, Red Porgy, Amberjacks, Tilefish, Exception, Wholesale/Retail Purchase Exemption.",
+    "harvest_type": "Recreational"
+   },
+   {
+    "rule_type": "Season",
+    "region": "Gulf (incl. Monroe)",
+    "value": "September 1 through November 10",
+    "details": "In all state waters of the Gulf of America, except in all waters of Monroe County, the season for the recreational harvest and possession of gag grouper shall be September 1 through November 10 each year. Except for persons harvesting gag grouper for commercial purposes pursuant to Rule 68B-14.0045, F.A.C., from November 11 through August 31, no person shall harvest in or from state waters of the Gulf of America, except in all waters of Monroe County, nor possess while in or on state waters of the Gulf of America, except in all waters of Monroe County, any gag grouper.",
+    "source_section": "68B-14.0039 Recreational Grouper and Tilefish Seasons.",
+    "harvest_type": "Recreational"
+   }
+  ],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Nassau grouper",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": []
+ },
+ {
+  "name": "Tilefish",
+  "scientific_name": null,
+  "regulations": [],
+  "uncategorized_content": []
+ }
+]
